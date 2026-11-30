@@ -49,11 +49,13 @@ Zie [Concept Map](#concept-map).
 :::
 
 # Deel 1 – Waar is thuis?
-* Les 1: Kom ik nog thuis? Kennismaken met Bee-Nav en de onderzoeksvraag. Voorkennis activeren.
-* Les 2: Waarom kom je nooit precies thuis? Geblinddoekt lopen en in één rechte lijn terug.
+- [Les 1: Kom ik nog thuis? Kennismaken met Bee-Nav en de onderzoeksvraag.](Les1.md)
+- [Les 2: Waarom kom je nooit precies thuis? Geblinddoekt lopen en in één rechte lijn terug.](Les2.md)
+
 # Deel 2 – Waar denkt de drone dat hij is?
-* Les 3: Hoe schrijf ik een verplaatsing op? Vectoren en representaties, thuisvector.
-* Les 4: Hoe houdt een drone bij waar hij is? Padintegratie, basisbewerkingen en eenheidsvector.
+- [Les 3: Hoe schrijf ik een verplaatsing op? Vectoren en representaties, thuisvector.](Les3.md)
+- [Les 4: Hoe houdt een drone bij waar hij is? Padintegratie, basisbewerkingen en eenheidsvector.](Les4.md)
+
 # Deel 3 – Wijst de drone de goede kant op?
 * Les 5: Wijst mijn thuisvector de goede kant op? Hoekfout, cosinusregel, inproduct.
 * Les 6: Kom ik met deze stap dichter bij huis? Projectie, loodrecht, optimale stap (examenopgave).

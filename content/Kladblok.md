@@ -1,7 +1,5 @@
 # Kladblok
 
-Dit is een kleine edit om voor Maarten te testen dat het systeem nog werkt.
-
 ## Werksessie 16 november (week 46/47)
 Ik heb van alles op papier uitgewerkt en overwogen, vandaag (maandag 16 november) wil ik hiervan zo veel mogelijk online krijgen.
 
