@@ -16,10 +16,14 @@
 - Input van Jeroen was nuttig en interessant, hier kan ik mee verder.
 - Mijn proces leeft op verschillende plekken: lokaal, Github, papier, hoofd.
     - Dus voor nu wil ik meer hardop denken en zichtbaar werken in Teachbook.
+- Gaandeweg vast dingen toevoegen aan expertrapport en docentenhandleiding.
 
 ## Taakjes 5 december
 - [X] Hoofdpagina aanpassen: leesinstructie en logboek.
-- [ ] Les 1 en les 2 doornemen en verbeteringen wensen.
+- [X] Les 1 doornemen en verbeteringen wensen.
+- [X] Les 1 voorkennis aanvullen.
+- [ ] Les 1 TUV toevoegen, voor nu als vragen, later als één keer te maken nulmeting.
+- [ ] Les 2 doornemen en verbeteringen wensen.
 - [ ] Les 3, 4 en 5 ook schetsen. 
 - [ ] Input van Jeroen in Teachbook zetten.
 - [ ] Concept map "skill tree" versie proberen met aandacht voor vectorleerdoelen.

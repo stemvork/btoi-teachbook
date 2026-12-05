@@ -1,5 +1,9 @@
 # Docentenhandleiding
 
+## Nog een plek geven, vast geschreven
+### Les 3.1 Voorkennis: Pythagoras voorbeeld onderbouwing en andere ideeën
+Met de coördinaten $P(4,3)$ krijgen we de simpelste rechthoekige driehoek die leerlingen kennen, de $3\text{-}4\text{-}5$-driehoek. Als aanvulling kan aandacht worden gegeven aan de verschillende bewijzen van de Stelling van Pythagoras `link`, bijv. met Sangakus `link` of aan veelvouden van de $3\text{-}4\text{-}5$-driehoek of een programmeerproblem zoals Project Euler waar rechthoekige $a\text{-}b\text{-}c$-driehoeken moeten worden gevonden met $a+b+c\leq 100$ `link`. Of aan "Pythagoras" in hogere dimensies. 
+
 ## 1. Doel en positionering
 
 Deze module is ontworpen voor het toekomstige vwo-vak **wiskunde techniek**. De kern bestaat uit minimaal tien uur onderwijs rond vectoren en wiskundig modelleren.

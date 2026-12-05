@@ -29,7 +29,7 @@ Je bent op zoek naar het volgende document:
 
 ## Logboek
 📋 Op basis van git commits.. 
-- 05 december 2026: Sinterklaasupdate voorbereiden
+- 05 december 2026: Sinterklaasupdate voorbereiden, Hoofdpagina aanpassen, Voorkennis aanvullen
 - 30 november 2026: Structureren van de lessen, beginnetje voor elke les.
 - 16 november 2026: Stand van zaken doornemen, Teachbook aanpassingen, Kladblok begonnen, Globale lessenindeling, Prioriteiten, Succescriteria. 
 - 09 november 2026: Raamwerk schrijven voor de drie producten, tekstuele aanpassingen.

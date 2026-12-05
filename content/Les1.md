@@ -1,5 +1,6 @@
 # Kom ik nog thuis? 
 
+## Achtergrond
 Stel je voor dat je door een onbekende stad bent gaan lopen. Je hebt geen telefoon en geen kaart bij je. Tijdens een flinke wandeling met veel bochten heb je soort van bijgehouden in welke richting en hoe ver je liep. *Kom je nog thuis?* Hoe pak je dat aan? `Eventueel een plaatje van deze situatie of van de volgende alinea.`
 
 Honingbijen hebben dagelijks hetzelfde probleem. Ze verlaten hun nest op zoek naar voedsel en moeten vervolgens hun weg naar huis vinden. Het gedrag dat bijen hierbij vertonen is de inspiratie geweest voor een navigatiestrategie voor kleine drones: Bee-Nav.
@@ -16,17 +17,74 @@ Korte presentatie door de MAVLab onderzoeksgroep.
 :::
 
 ## Onderzoeksvraag
-`Moet scherper.` Geïnspireerd door de leervluchten van honingbijen hebben de onderzoekers twee bestaande concepten geocombineerd, namelijk _padintegratie_ en een _visueel geheugen_. Daardoor hoeft een drone minder rekenkracht mee aan boord te hebben en zijn dus ook kleinere zelf-navigerende drones mogelijk. Tot nu toe zou een drone een grote computer moeten dragen of de navigatie moeten uitbesteden aan een computer op afstand, met alle uitdagingen van dien. 
+Vergelijk de volgende onderzoeksvragen. Wat komt er bij kijken om die vraag te beantwoorden? Welke aspecten krijgen meer of juist minder aandacht? Welke vraag klopt het beste bij het wetenschappelijke paper en welke past het beste bij deze module? `Vragen is prima, maar leerlingen moeten hun antwoord ook ergens mee kunnen vergelijken. Een module moet iets vertellen en uiteenzetten, niet alleen vragen. Verschil tussen klasgesprek voeren en materiaal schrijven. Bijvoorbeeld per vraag wat aspecten noemen die nodig zijn om de vraag te beantwoorden, overeenkomsten en verschillen en aangeven welke volgens mij het beste bij onderzoek en module passen.`
+- Kan een heel kleine drone, met weinig rekenkracht aan boord, zelf de weg terug naar huis vinden?
+- Hoe groot mogen de fouten in richting en afstand zijn, zodat een drone met padintegratie toch weer terugkomt in het gebied rond zijn thuis dat hij heeft leren herkennen?
+- Hoe precies moet een drone zijn route bijhouden om zijn thuisgebied terug te vinden?
+- Hoe groot mag de koersfout van drone zijn om nog in zijn thuisgebied uit te komen?
+
+% `Moet scherper.` Geïnspireerd door de leervluchten van honingbijen hebben de onderzoekers twee bestaande concepten geocombineerd, namelijk _padintegratie_ en een _visueel geheugen_. Daardoor hoeft een drone minder rekenkracht mee aan boord te hebben en zijn dus ook kleinere zelf-navigerende drones mogelijk. Tot nu toe zou een drone een grote computer moeten dragen of de navigatie moeten uitbesteden aan een computer op afstand, met alle uitdagingen van dien. 
+
 
 ## Wiskundige voorkennis
-In deze module zullen de volgende onderwerpen als voorkennis worden beschouwd:
-- assenstelsels en coördinaten
-- meetkunde van zijden en hoeken, waaronder:
-    - de stelling van Pythagoras
-    - rekenen aan gelijkvormigheid
-    - rekenen aan hoeken en zijden met SOSCASTOA
+Neem de volgende situatie: een drone vertrekt vanuit thuis (punt $O$) en staat nu in punt $P(4,3)$. De volgende vragen moet je kunnen beantwoorden met jouw voorkennis van meetkunde. `Plaatje wenselijk.`
+- Waar is de drone? 
+- Hoe ver is de drone van huis? 
+- In welke richting staat de drone ten opzicht van thuis? **SOSCASTOA**
+- Waar is de drone halverwege? **Gelijkvormigheid**
 
-`Hier enkele voorbeelden en definities geven om de voorkennis inhoudelijk door te nemen.`
+Over elk van deze zaken zullen we één en ander herhalen, waarbij we ook meteen wat afspraken kunnen maken die in deze module zullen gelden.
+
+### Assenstelsels en coördinaten
+We spreken af dat een assenstelsel twee assen heeft, de $x$-as en de $y$-as. Waar deze assen elkaar snijden is de oorsprong, het punt $O(0,0)$. Als we een punt $P(4,3)$ schrijven, dan lezen we dit als $P(x_P,y_P)$ dus $x_P=4$ en $y_P=3$. De positieve $x$-as wijst naar het oosten en de positieve $y$-as wijst naar het noorden. Tenzij anders vermeld zijn de afstanden in meters.
+
+:::{tip} Check 1
+Een drone vliegt vanuit thuis 3 meter naar het oosten en dan 2 meter naar het zuiden en dan 1 meter naar het westen. In welk punt staat hij nu?
+:::
+
+### Stelling van Pythagoras
+De afstand van $O$ tot $P$ is de schuine zijde van een rechthoekige driehoek. Met de stelling van Pythagoras: $$ OP=\sqrt{x^2+y^2} $$
+
+Voor $P(4,3)$: $OP=\sqrt{4^2+3^2}=\sqrt{25}=5$ meter.
+
+NB: De drone heeft misschien een veel langere route gevlogen. De afstand tot huis hangt alleen af van waar de drone nu is.
+
+:::{tip} Check 2
+Hoe ver staat de drone uit check 1 van huis? Hoeveel meter heeft hij gevlogen?
+:::
+
+### Richtingshoeken
+De richtingshoek $\alpha$ is de hoek tussen de positieve $x$-as en de lijn $OP$, tegen de klok in gemeten. In de rechthoekige driehoek geldt "SOS CAS TOA":
+
+$$ \sin(\alpha)=\frac{y}{OP}\quad \cos(\alpha)=\frac{x}{OP}\quad \tan(\alpha)=\frac{y}{x} $$
+
+Andersom kan ook. Weet je de afstand en de hoek, dan vind je de coördinaten met de volgende uitdrukkingen:
+
+$$ x = OP\cdot\cos(\alpha)\quad y = OP\cdot\sin(\alpha) $$
+
+:::{tip} Check 3
+Een drone vliegt vanuit thuis 10 meter onder een richtingshoek van $30^\circ$. Bereken zijn coördinaten.
+
+Een ander drone staat in $Q(-4,3)$. Je rekenmachine geeft $\tan^{-1}(\frac{3}{-4})\approx 36,9^\circ$. Maak een schets. Is dat de richtingshoek van $Q$?
+:::
+
+### Gelijkvormigheid
+Vliegt de drone in een rechte lijn van $O$ naar $P$, dan is op elk moment een gelijkvormige rechthoekige driehoek te maken van de horizontale en de verticale verplaasting, en $OP$ als schuine zijde.  Gelijkvormig betektent hier dat de driehoeken dezelfde vorm hebben, ook al zijn ze niet even groot. De richtingshoek is even groot en omdat er ook een rechte hoek is. Alle zijden worden met dezelfde factor vermenigvuldigd. `Verwoording kan helderder/preciezer.`
+
+Halverwege (factor $\frac{1}{2}$) staat de drone in $(2;1,5)$. Of na 1 meter vliegen (factor $\frac{1}{5}$ want $OP=5$) staat hij in $(0,8;0,6)$. 
+
+:::{tip} Check 4
+De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In welk punt is hij dan?
+:::
+
+% In deze module zullen de volgende onderwerpen als voorkennis worden beschouwd:
+% - assenstelsels en coördinaten
+% - meetkunde van zijden en hoeken, waaronder:
+%     - de stelling van Pythagoras
+%     - rekenen aan gelijkvormigheid
+%     - rekenen aan hoeken en zijden met SOSCASTOA
+% 
+% `Hier enkele voorbeelden en definities geven om de voorkennis inhoudelijk door te nemen.`
 
 
 ## TUV diagnostische vragen
