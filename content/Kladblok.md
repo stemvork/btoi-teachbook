@@ -1,9 +1,36 @@
 # Kladblok
 
-## Werksessie 16 november (week 46/47)
+# Sinterklaasupdate 
+- Planning
+- Concept map
+- Begeleidingsbehoefte
+- Bottlenecks
+- Leerlinghandleiding
+- Docentenhandleiding
+- Expertrapport
+
+## Overwegingen
+- Zowel Bee-Nav als vectorwiskunde moeten voldoende aandacht krijgen.
+- Voor nu is af en mogelijk goed genoeg even het belangrijkste, ik begin achter te lopen.
+- Gestructureerd werken helpt om dingen niet opnieuw te hoeven doen of te "zwemmen".
+- Input van Jeroen was nuttig en interessant, hier kan ik mee verder.
+- Mijn proces leeft op verschillende plekken: lokaal, Github, papier, hoofd.
+    - Dus voor nu wil ik meer hardop denken en zichtbaar werken in Teachbook.
+
+## Taakjes 5 december
+- [ ] Hoofdpagina aanpassen: leesinstructie en logboek.
+- [ ] Les 1 en les 2 doornemen en verbeteringen wensen.
+- [ ] Les 3, 4 en 5 ook schetsen. 
+- [ ] Input van Jeroen in Teachbook zetten.
+- [ ] Concept map "skill tree" versie proberen met aandacht voor vectorleerdoelen.
+
+## Bugs
+- ❌ Vanaf de hero page werkt het menu niet?
+
+# Werksessie 16 november (week 46/47)
 Ik heb van alles op papier uitgewerkt en overwogen, vandaag (maandag 16 november) wil ik hiervan zo veel mogelijk online krijgen.
 
-### Globale lessenindeling
+# Globale lessenindeling
 1. (Evalueren) Kom ik nog thuis? Wat weet ik al?
 
 In deze les wordt de voorkennis opgehaald en besproken, waaronder coördinaten, Pythagoras en goniometrie. Leerlingen maken kennis met Bee-Nav en de centrale vraag door middel van een video met kijkvragen. Tot slot is er aandacht voor (een deel van) de TUV diagnostische voortoets.
@@ -67,7 +94,7 @@ Wijst mijn thuisvector de goede kant op? Hoekfout, cosinusregel, inproduct.
 
 ### Examenopgave feedback Jeroen verwerken
 
-### Definitieve leerdoelen en succescriteria
+# Definitieve leerdoelen en succescriteria
 
 Eindterm 21 bevat een verplicht deel in vijf bullets, hier uitgewerkt tot leerdoelen 1 t/m 9 met door mij opgestelde succescriteria. De volgorde is soms iets anders, maar per groep staat geciteerd welke bolletjes worden gedekt. Daarnaast staan er bullets met "te denken valt aan" die hierin voor nu ook zijn meegenomen als leerdoel 10 t/m 12.
 
@@ -76,7 +103,7 @@ Ik heb ondertussen het gevoel dat dit meer dan 10 uur aan onderwijs gaat worden,
 :::
 
 
-#### A. De vector als object
+## A. De vector als object
 > een vector interpreteren als een object met lengte en richting en typeren in termen van richtingshoek en kentallen;
 >
 > berekenen van de lengte van een vector;
@@ -92,7 +119,7 @@ Ik heb ondertussen het gevoel dat dit meer dan 10 uur aan onderwijs gaat worden,
     * Ik kan de richtingshoek bepalen in alle kwadranten (controle met schets).
     * Ik kan kentallen berekenen uit lengte en hoek.
 
-#### B. Rekenen met vectoren
+## B. Rekenen met vectoren
 > rekenen met vectoren: optellen en scalair vermenigvuldigen;
 4.  De leerling telt vectoren op en trekt ze af, zowel meetkundig (kop-staart, parallellogram) als met kentallen, en legt uit waarom beide methodes hetzelfde opleveren.
     * Ik kan kop-staart- en parallellogramconstructies correct tekenen.
@@ -106,7 +133,7 @@ Ik heb ondertussen het gevoel dat dit meer dan 10 uur aan onderwijs gaat worden,
     * Ik kan een route van meerdere stappen samenvatten in één resultante.
     * Ik kan de tegengestelde van een resultante vector geven.
 
-#### C. Lijnen
+## C. Lijnen
 > beschrijven van lijnen in het vlak met vectorvoorstellingen;
 7.  De leerling stelt een vectorvoorstelling op van een lijn (steunvector + λ · richtingsvector), interpreteert de parameter λ, en zet om naar een vergelijking $ax + by = c$ en terug.
     * Ik kan een vectorvoorstelling door twee punten opstellen.
@@ -116,7 +143,7 @@ Ik heb ondertussen het gevoel dat dit meer dan 10 uur aan onderwijs gaat worden,
     * Ik kan een stelsel met twee lijnen (parameters $\lambda$ en $\mu$) opstellen en oplossen.
     * Ik kan herkennen wanneer richtingsvectoren veelvouden van elkaar zijn.
 
-#### D. Inproduct en hoek
+## D. Inproduct en hoek
 > berekenen van het inproduct van twee vectoren en de hoek tussen twee vectoren.
 >
 > onderzoeken of twee lijnen elkaar loodrecht snijden;
@@ -130,7 +157,7 @@ Ik heb ondertussen het gevoel dat dit meer dan 10 uur aan onderwijs gaat worden,
      * Ik kan bij $ax+by=c$ de normaalvector $\begin{pmatrix}a\\b\end{pmatrix}$ aflezen.
      * Ik kan loodrechte lijnen opstellen.
 
-#### E. Toepassen in contexten
+## E. Toepassen in contexten
 > de relatie tussen de plaats-, snelheids- en versnellingsvector bespreken;
 > 
 > vectoren gebruiken bij probleemsituaties;
@@ -145,9 +172,9 @@ Ik heb ondertussen het gevoel dat dit meer dan 10 uur aan onderwijs gaat worden,
      * Ik kan een evenwicht beschrijven als de som van de krachten gelijk aan de nulvector.
      * Ik kan een uitkomst terugvertalen en op redelijkheid controleren.
 
-### Eerste toevoegingen expertrapport
+## Eerste toevoegingen expertrapport
 
-### Video over Bee-Nav
+# Video over Bee-Nav
 [Efficient robot navigation inspired by honeybee learning flights](https://www.youtube.com/watch?v=Og6wvKqWLow)
 
 Voordelen:
@@ -160,7 +187,7 @@ Nadelen:
 - Engelstalig en vaktermen worden niet verder toegelicht (bijv. odometry)
 - Achtergrondmuziek
 
-### Prioriteiten voor 10 uur wiskunde-onderwijs
+# Prioriteiten voor 10 uur wiskunde-onderwijs
 Eerste prioriteit is een goede implementatie van eindterm 21 die past bij het paper (dus ik mag iets schrappen als het echt niet fijn past bij het paper). Dit noem ik `must-have`. Daarna dingen die passen als de lessen op tijd lopen `should-have`. Verdiepingen en zijsporen zijn `could-have`. Tot slot zijn `won't-have` de zaken die buiten de module vallen vanwege de omvang of gebrek aan aansluiting, op basis van wat ik nu inschat. (Deze prioritering volgt dus het MoSCoW principe.)
 
 Must-have:
