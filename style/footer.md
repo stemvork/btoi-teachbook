@@ -14,14 +14,13 @@ no-update-date: true
 :align: left
 ```
 
-Want your own project? Visit our [starterkit](https://github.com/TUD-JB-OS/starterkit)
+Want your own project? Visit our [starterkit](https://github.com/TUD-JB-OS/starterkit).
+Originally made by Freek Pols.
 ::::
 
 
 ::::{div}
 ::::
-
-<!-- Link columns -->
 
 % This a _second_ grid embedded within the first one, to create nicer
 % responsive design experience. This grid will have a single column on narrow screens,

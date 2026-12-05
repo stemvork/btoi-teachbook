@@ -1,10 +1,10 @@
 ---
-title: The TUD starterkit for open publishing with JupyterBook
+title: Bee-Nav - Kom ik nog thuis?
 site:
   hide_outline: true
   hide_toc: true
-  hide_title_block: true
-  hide_authors: false
+  hide_title_block: false
+  hide_authors: true
       
 numbering:
   title:
@@ -13,20 +13,24 @@ numbering:
 no-update-date: true
 ---
 
-+++ { "kind": "split-image" }
+# Bee-Nav - Kom ik nog thuis?
+<br />
 
-## The TUD starterkit for open publishing with JupyterBook
+:::{note} Colofon
+Deze module is geschreven in het kader van Bètatechnische Onderwijsinnovatie aan de TU Delft. Naar aanleiding van een recente publicatie 📋 is lesmateriaal ontwikkeld voor het voortgezet onderwijs. Mijn dank gaat uit naar de volgende begeleiders en medestudenten: 📋. 
+::: 
+## Snel wegwijs worden?
 
-a quick setup for your open publishing project.
+Je bent op zoek naar het volgende document:
+- [Leerlinghandleiding](Leerlinghandleiding.md): het lesmateriaal voor wiskundeonderwijs over vectoren aan de hand van Bee-Nav.
+- [Docentenhandleiding](Docentenhandleiding.md): aanvullende materialen voor docenten die deze module willen gebruiken.
+- [Expertrapport](Expertrapport.md): verantwoording van de gemaakte keuzes en verdieping in de materie.
+- [Kladblok](Kladblok.md): meelezen met het proces. 
 
-{button}`Use this template <https://github.com/new?template_name=starterkit&template_owner=TUD-JB-OS>`  
-
-Originally created by  
-*Freek Pols*
-
-![](figures/cover.png)
-
-+++
-
-This thesis reports on the use of Jupyter Book for open publishing at TU Delft - especially bachelor and master thesis. It provides a quick setup for your open publishing project, including a template and guidelines for using Jupyter Book effectively. The starterkit is designed to help you create and share your research in an open and accessible way.
-
+## Logboek
+📋 Op basis van git commits.. 
+- 05 december 2026: Sinterklaasupdate voorbereiden
+- 30 november 2026: Structureren van de lessen, beginnetje voor elke les.
+- 16 november 2026: Stand van zaken doornemen, Teachbook aanpassingen, Kladblok begonnen, Globale lessenindeling, Prioriteiten, Succescriteria. 
+- 09 november 2026: Raamwerk schrijven voor de drie producten, tekstuele aanpassingen.
+- 02 oktober 2026: Teachbook aanpassen, Concept map, Inleiding, Examenopgave, Abstract.

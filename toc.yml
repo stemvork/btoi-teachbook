@@ -13,6 +13,7 @@ project:
         - file: content/Les2.md
         - file: content/Les3.md
         - file: content/Les4.md
+        - file: content/Les5.md
     - file: content/Docentenhandleiding.md
     - file: content/Expertrapport.md
     - file: content/Kladblok.md

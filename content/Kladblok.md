@@ -18,7 +18,7 @@
     - Dus voor nu wil ik meer hardop denken en zichtbaar werken in Teachbook.
 
 ## Taakjes 5 december
-- [ ] Hoofdpagina aanpassen: leesinstructie en logboek.
+- [X] Hoofdpagina aanpassen: leesinstructie en logboek.
 - [ ] Les 1 en les 2 doornemen en verbeteringen wensen.
 - [ ] Les 3, 4 en 5 ook schetsen. 
 - [ ] Input van Jeroen in Teachbook zetten.
