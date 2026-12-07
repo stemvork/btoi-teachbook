@@ -91,6 +91,22 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 
 `Hier worden leerlingen verwezen naar een omgeving waar ze de Technical Understanding of Vectors (TUV) diagnostische vragen éénmalig als nulmeting maken. Aan het eind van de module zou deze test kunnen worden herhaald.`
 
+`Update: voor nu staan de vragen ook (kort) hier. Afbeeldingen volgen. Dit materiaal is een vertaling en hertekening van: ` [Supplemental materials](https://journals.aps.org/prstper/supplemental/10.1103/PhysRevSTPER.10.020115/Supplemental_Material.pdf)
+
+1. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die de som $\vec{a}+\vec{b}$ weergeeft.
+2. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Welke optie is de beste interpretatie van het inproduct ($\vec{a}\cdot\vec{b}$)?
+3. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Kies de optie die past bij de $y$-component van $\vec{a}$ (dus $\vec{a}_y$).
+4. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$ die een onderlinge hoek $\theta$ hbben. De lengte van vector $\vec{a}$ is $|\vec{a}|$ en de lengte van vector $\vec{b}$ is $|\vec{b}|$. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
+5. In de figuur hieronder staat de vector $\vec{a}$ en een lijst vectoren. Welke vector(en) hebben dezelfde richting als vector $\vec{a}$?
+6. Laat $\vec{a}=\hat{x}+3\hat{y}$ en $\vec{b}=5\hat{x}$ vectoren zijn. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
+7. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Kies de optie die past bij de $x$-component van $\vec{a}$ (dus $\vec{a}_x$).
+8. In de figuur hieronder staat de vector $\vec{a}$. Kies de optie die past bij de vector $-3\vec{a}$.
+9. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die past bij de verschilvector $\vec{a}-\vec{b}$.
+10. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Laat $|\vec{a}|$ de lengte van vector $\vec{a}$ zijn. Welke optie hoort bij de lengte van de $x$-component van de vector $\vec{a}$ (dus $|\vec{a}_x|$)?
+11. Laat $\vec{a}=2\hat{x}+2\hat{y}$ een vector zijn. Welke optie past bij de lengte van deze vector?
+12. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die past bij de verschilvector $\vec{a}-\vec{b}$.
+
+
 :::{note .dropdown} Structuur
 1. Aanleiding: waarom willen we dit weten?
     - 50-100 woorden

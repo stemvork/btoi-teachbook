@@ -1,5 +1,13 @@
 # Expertrapport
 
+## TUV 
+Barniol en Zavala
+- Supplemental materials 12 items without context https://journals.aps.org/prstper/supplemental/10.1103/PhysRevSTPER.10.020115/Supplemental_Material.pdf
+- Entire test? https://journals.aps.org/prper/pdf/10.1103/PhysRevSTPER.10.010121
+- Earlier publication https://www.per-central.org/items/detail.cfm?ID=13098
+- IEEE https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10343624
+- Tutorial worksheet https://www.ejmste.com/download/a-tutorial-worksheet-to-help-students-develop-the-ability-to-interpret-the-dot-product-as-a-4607.pdf
+
 ## 1. Inleiding
 
 Deze BTOI-module vertaalt recent wetenschappelijk onderzoek naar robotnavigatie naar onderwijs voor het toekomstige vwo-vak wiskunde techniek.
