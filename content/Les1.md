@@ -1,4 +1,5 @@
 # Kom ik nog thuis? 
+Kennismaken met Bee-Nav en de onderzoeksvraag.
 
 ## Achtergrond
 Stel je voor dat je door een onbekende stad bent gaan lopen. Je hebt geen telefoon en geen kaart bij je. Tijdens een flinke wandeling met veel bochten heb je soort van bijgehouden in welke richting en hoe ver je liep. *Kom je nog thuis?* Hoe pak je dat aan? `Eventueel een plaatje van deze situatie of van de volgende alinea.`
@@ -96,7 +97,7 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 1. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die de som $\vec{a}+\vec{b}$ weergeeft.
 2. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Welke optie is de beste interpretatie van het inproduct ($\vec{a}\cdot\vec{b}$)?
 3. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Kies de optie die past bij de $y$-component van $\vec{a}$ (dus $\vec{a}_y$).
-4. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$ die een onderlinge hoek $\theta$ hbben. De lengte van vector $\vec{a}$ is $|\vec{a}|$ en de lengte van vector $\vec{b}$ is $|\vec{b}|$. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
+4. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$ die een onderlinge hoek $\theta$ hebben. De lengte van vector $\vec{a}$ is $|\vec{a}|$ en de lengte van vector $\vec{b}$ is $|\vec{b}|$. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
 5. In de figuur hieronder staat de vector $\vec{a}$ en een lijst vectoren. Welke vector(en) hebben dezelfde richting als vector $\vec{a}$?
 6. Laat $\vec{a}=\hat{x}+3\hat{y}$ en $\vec{b}=5\hat{x}$ vectoren zijn. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
 7. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Kies de optie die past bij de $x$-component van $\vec{a}$ (dus $\vec{a}_x$).
