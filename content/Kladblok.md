@@ -41,6 +41,34 @@
 ## Bugs
 - ❌ Vanaf de hero page werkt het menu niet?
 
+# Overleg met Jeroen (25 november)
+- Wat is er afgekomen?
+    - Week 46
+        - 🟢 Globale indeling over 12 lessen
+        - 🟡 Twee lessen volledig uitgewerkt (docentenhandleiding + leerlinghandleiding)
+        - 🟡 Examenopgave feedback Jeroen doornemen
+    - Week 47
+        - 🟢 Definitieve leerdoelen + succescriteria
+        - 🔴 Nog twee of drie lessen uitwerken
+        - 🔴 Eerste toevoegingen expertrapport
+- Wat gebeurde er?
+    - Drie dagdelen vervallen door omstandigheden (werk + overlijden)
+    - Vrijdagavond 20 november "zwemmen" of te moe
+    - Emiel nog niet gecontact over applets Harmonische Analyse
+    - Benieuwd hoe medestudenten de lessen uitschrijven
+- Input vanuit Jeroen bij lesindeling en leerdoelen
+    - Wortel-n-fout bij n meetfouten in les 2
+    - Vectoren zonder kentallen in les 4
+        - Kepler? 
+        - Zeshoekprobleem
+        - Zwaartepunt bepalen (bijv. geodriehoekige tafel)
+    - les 5: Arbeid = F inproduct s (projecties)
+    - les 12: je hebt een model/onderzoeksvraag, kan te grof zijn, discussie van kwaliteit en aanbevelingen vervolgonderzoek
+    - leerdoel 3: definitie van phi
+    - leerdoel 11/12: een object in evenwicht: krachten en momenten
+        - Als krachten in evenwicht zijn, dan hangt momentsvoorwaarde niet van gekozen draaipunt af (het belang van vrije vectoren) --> expertrapport?
+        - Bewegend object (puntmassa) en die heeft snelheid op een zeker tijdstip op een bepalade plek en er werkt een kracht (ontbinden in parallel en loodrecht) --> expertrapport
+
 # Werksessie 16 november (week 46/47)
 Ik heb van alles op papier uitgewerkt en overwogen, vandaag (maandag 16 november) wil ik hiervan zo veel mogelijk online krijgen.
 
