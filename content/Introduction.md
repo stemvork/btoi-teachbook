@@ -6,8 +6,17 @@ abstract: |
 # Inleiding
 
 Op basis van het paper [Efficient robot navigation inspired by honeybee learning flights (2026)](https://www.nature.com/articles/s41586-026-10461-3) heb ik de volgende concept map gemaakt. Hierin worden de kernconcepten van het onderzoek met elkaar in verband gebracht. Voor de doelgroep "vwo techniek (vanaf 2029)" 📝 zijn daarna ter verkenning een aantal examenopgaven 📝 opgesteld. Op basis van een aantal ontwerpprincipes 📝 heb ik daarna een leerdoelenlijst, lesmaterialen en opgaven ontworpen.
+ 
+% ```{figure} https://github.com/stemvork/btoi-teachbook/blob/main/content/figures/BeeNav.drawio.svg?raw=true
+% :label: concept-map
+% :alt: Concept map of the Bee-Nav paper
+% :align: center
+% 
+% Kernconcepten uit het Bee-Nav paper en de verbanden ertussen.
+% ```
 
-```{figure} https://github.com/stemvork/btoi-teachbook/blob/main/content/figures/BeeNav.drawio.svg?raw=true
+```{figure} assets/conceptmap.svg
+:name: concept-map
 :label: concept-map
 :alt: Concept map of the Bee-Nav paper
 :align: center
@@ -15,7 +24,16 @@ Op basis van het paper [Efficient robot navigation inspired by honeybee learning
 Kernconcepten uit het Bee-Nav paper en de verbanden ertussen.
 ```
 
-:::{note .dropdown open=true} Enkele vragen en associaties
+```{figure} assets/lessen-leerdoelen.svg
+:name: lessen-leerdoelen
+:label: lessen-leerdoelen
+:alt: Lessen en leerdoelen in deze module
+:align: center
+
+Overzicht van lessen en leerdoelen in deze module.
+```
+
+:::{warning .dropdown} Oud: enkele vragen en associaties
 - Welke andere robotnavigatiestrategieën zijn er?
 - Wat zijn constraints?
 - Hoe draagt dit onderzoek bij (🐝) aan vooruitgang?

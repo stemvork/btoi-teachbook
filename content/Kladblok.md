@@ -34,8 +34,9 @@
 - [X] Les 3 uitwerken.
 - [ ] Les 4 uitwerken.
 - [ ] Les 5 schetsen.
-- [ ] Input van Jeroen in Teachbook zetten.
-- [ ] Concept map "skill tree" versie proberen met aandacht voor vectorleerdoelen.
+- [X] Input van Jeroen in Teachbook zetten.
+- [X] Concept map omzetten naar Mermaid om makkelijker te kunnen bewerken.
+- [X] Concept map "skill tree" versie proberen met aandacht voor vectorleerdoelen.
 - [ ] Afbeeldingen maken bij les 1 vertaalde TUV.
 
 ## Bugs
