@@ -30,8 +30,10 @@
 
 ## Taakjes 7 december
 - [X] Les 1 TUV toevoegen, voor nu als vragen, later als één keer te maken nulmeting.
-- [ ] Les 2 doornemen en verbeteringen wensen.
-- [ ] Les 3, 4 en 5 ook schetsen. 
+- [X] Les 2 doornemen en verbeteringen wensen.
+- [X] Les 3 uitwerken.
+- [ ] Les 4 uitwerken.
+- [ ] Les 5 schetsen.
 - [ ] Input van Jeroen in Teachbook zetten.
 - [ ] Concept map "skill tree" versie proberen met aandacht voor vectorleerdoelen.
 - [ ] Afbeeldingen maken bij les 1 vertaalde TUV.

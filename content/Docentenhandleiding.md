@@ -24,6 +24,15 @@ Met de coördinaten $P(4,3)$ krijgen we de simpelste rechthoekige driehoek die l
 - Scheefheid: liggen alle punten aan dezelfde kant? Dit kan duiden op een systematische fout.
 - Wees bedacht op route vs. verplaatsing. 
 
+### Les 3: pijlendictee
+Bij het verzamelen van de zinnen komen er drie soorten naar boven:
+- kentallen (3 naar rechts en 2 omhoog)
+- lengte en richting (poolvorm, bijv. 3,6 lang en schuin omhoog)
+- twee punten (bijv. van $(1,1)$ naar $(4,3)$)
+
+### Les 3: misconcepten
+Pas op: leerlingen verwarren vectoren met punten of met lengte. Leerlingen maken kwadrantfouten bij het werken met de tangens. Leerlingen verwisselen soms x en y in de kentallen.
+
 ## 1. Doel en positionering
 
 Deze module is ontworpen voor het toekomstige vwo-vak **wiskunde techniek**. De kern bestaat uit minimaal tien uur onderwijs rond vectoren en wiskundig modelleren.
