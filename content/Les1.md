@@ -130,6 +130,28 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 :::
 ::::
 3. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Kies de optie die past bij de $y$-component van $\vec{a}$ (dus $\vec{a}_y$).
+::::{grid} 2 3 3 6
+:class: vector-grid
+:::{grid-item}
+![Vraag 3](assets/les1-tuv3.svg)
+:::
+:::{grid-item}
+![Antwoord 1A](assets/les1-tuv3a.svg)
+:::
+:::{grid-item}
+![Antwoord 1B](assets/les1-tuv3b.svg)
+:::
+:::{grid-item}
+![Antwoord 1C](assets/les1-tuv3c.svg)
+:::
+:::{grid-item}
+![Antwoord 1D](assets/les1-tuv3d.svg)
+:::
+:::{grid-item}
+![Antwoord 1E](assets/les1-tuv3e.svg)
+:::
+::::
+
 4. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$ die een onderlinge hoek $\theta$ hebben. De lengte van vector $\vec{a}$ is $|\vec{a}|$ en de lengte van vector $\vec{b}$ is $|\vec{b}|$. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
 5. In de figuur hieronder staat de vector $\vec{a}$ en een lijst vectoren. Welke vector(en) hebben dezelfde richting als vector $\vec{a}$?
 6. Laat $\vec{a}=\hat{x}+3\hat{y}$ en $\vec{b}=5\hat{x}$ vectoren zijn. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
