@@ -250,8 +250,46 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 :::
 ::::
 10. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Laat $|\vec{a}|$ de lengte van vector $\vec{a}$ zijn. Welke optie hoort bij de lengte van de $x$-component van de vector $\vec{a}$ (dus $|\vec{a}_x|$)?
+::::{grid} 2 2 2 2
+:::{grid-item}
+![Vraag 10](assets/les1-tuv10.svg)
+:::
+:::{grid-item}
+* A. $|\vec{a}_x|=|\vec{a}|\tan{\varphi}$
+* B. $|\vec{a}_x|=\dfrac{|\vec{a}|}{\cos{\varphi}}$
+* C. $|\vec{a}_x|=|\vec{a}|\sin{\varphi}$
+* D. $|\vec{a}_x|=|\vec{a}|\cos{\varphi}$
+* E. $|\vec{a}_x|=\dfrac{|\vec{a}|}{\sin{\varphi}}$
+:::
+::::
 11. Laat $\vec{a}=2\hat{x}+2\hat{y}$ een vector zijn. Welke optie past bij de lengte van deze vector?
+* A. $2$
+* B. $\sqrt{8}$
+* C. $4$
+* D. $\frac{2}{\sqrt{8}}\hat{x}+\frac{2}{\sqrt{8}}\hat{y}$
+* E. $8$
 12. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die past bij de verschilvector $\vec{a}-\vec{b}$.
+::::{grid} 2 3 3 6
+:class: vector-grid
+:::{grid-item}
+![Vraag 12](assets/les1-tuv12.svg)
+:::
+:::{grid-item}
+![Antwoord 12A](assets/les1-tuv12a.svg)
+:::
+:::{grid-item}
+![Antwoord 12B](assets/les1-tuv12b.svg)
+:::
+:::{grid-item}
+![Antwoord 12C](assets/les1-tuv12c.svg)
+:::
+:::{grid-item}
+![Antwoord 12D](assets/les1-tuv12d.svg)
+:::
+:::{grid-item}
+![Antwoord 12E](assets/les1-tuv12e.svg)
+:::
+::::
 
 
 :::{note .dropdown} Structuur
