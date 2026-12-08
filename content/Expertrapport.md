@@ -72,6 +72,14 @@ Per principe wordt in de definitieve versie beschreven:
 ## 7. Ontwerp van de module
 ## 8. Beoordeling van leerlingleren
 ## 9. Implementatie en randvoorwaarden
+### Draw.io vs. Mermaid vs. SVG compilatie
+Draw.io is een website waar je mindmaps en andere diagrammen kunt maken. Het aanpassen van de mindmap gaat altijd via de site en dan exporteren en in Teachbook zetten. In Draw.io kon ik makkelijk een eerste digitale versie maken van de papieren concept map voor de pitches en eerste stappen met het Teachbook. De geëxporteerde afbeelding was echter statisch (PNG) of een moeilijk leesbare SVG.
+
+Mermaid is een opmaaktaal voor diagrammen, waarmee je diagrammen kunt genereren. Hierdoor kan de conceptmap onderdeel worden van het Teachbook en zijn wijzigingen meteen zichtbaar. Met Mermaid kon ik de conceptmap als knopen en relaties beschrijven om een vergelijkbare concept map te genereren. Het was veel moeite om de conceptmap te laten lijken op het eerdere ontwerp (of vergelijkbaar) en uiteindelijk niet mogelijk de precieze plek van teksten en kaders te bepalen.
+
+De resulterende diagrammen waren in beide gevallen SVG bestanden, een soort HTML voor plaatjes wat ik al ken van andere projecten. Omdat ik niet alle functies van Mermaid nodig heb, kan ik het mij veroorloven een vergelijkbare brug te bouwen (knopen en relaties omzetten naar SVG). Daardoor heb ik volledige controle over het bestand en blijft het relatief leesbaar. Nu kan ik de knopen en relaties declaratief beschrijven en toch volledige controle over de layout hebben. Op termijn zou ik daar interactieve knoppen van willen maken, bijv. een skill tree die in verbinding staat met lessen, definities of opgaven. Grootste nadeel van de oplossing is dat het veel tijd heeft gekost om het script te maken en ik nog niet weet hoeveel aanpassingen ik aan de diagrammen wil doen en of ik dan niet ook weer het script zal moeten aanpassen. Het risico op _technical debt_ is groot.
+
+
 ## 10. Reflectie en beperkingen
 
 ## Literatuur

@@ -27,9 +27,22 @@ Je bent op zoek naar het volgende document:
 - [Expertrapport](Expertrapport.md): verantwoording van de gemaakte keuzes en verdieping in de materie.
 - [Kladblok](Kladblok.md): meelezen met het proces. 
 
+## Module in afbeeldingen
+::::{grid} 1 1 12 12 
+:::{grid-item}
+:columns: 5
+![Concept map](assets/conceptmap.svg)
+:::
+:::{grid-item}
+:columns: 7
+![Lessen en leerdoelen](assets/lessen-leerdoelen.svg)
+:::
+::::
+
 ## Logboek
-📋 Op basis van git commits.. 
-- 08 december 2026: Sinterklaasupdate Afbeeldingen TUV 1, Layout beter, TUV 2-3-4-5-6-7-8-9-10-11-12,
+- 08 december 2026: Sinterklaasupdate Conceptmap, Lessen en Leerdoelen
+- 08 december 2026: Sinterklaasupdate TUV 2-3-4-5-6-7-8-9-10-11-12
+- 08 december 2026: Sinterklaasupdate Afbeeldingen TUV 1, Layout beter
 - 07 december 2026: Sinterklaasupdate Concept map/Les- en leerdoeloverzicht
 - 07 december 2026: Sinterklaasupdate TUV in les 1, Les 2 verbeteren, Les 3 uitwerken
 - 05 december 2026: Sinterklaasupdate voorbereiden, Hoofdpagina aanpassen, Voorkennis aanvullen
@@ -37,3 +50,5 @@ Je bent op zoek naar het volgende document:
 - 16 november 2026: Stand van zaken doornemen, Teachbook aanpassingen, Kladblok begonnen, Globale lessenindeling, Prioriteiten, Succescriteria. 
 - 09 november 2026: Raamwerk schrijven voor de drie producten, tekstuele aanpassingen.
 - 02 oktober 2026: Teachbook aanpassen, Concept map, Inleiding, Examenopgave, Abstract.
+
+📋 Op basis van git commits.. 
