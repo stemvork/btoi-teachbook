@@ -206,6 +206,27 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 :::
 ::::
 8. In de figuur hieronder staat de vector $\vec{a}$. Kies de optie die past bij de vector $-3\vec{a}$.
+::::{grid} 2 3 3 6
+:class: vector-grid
+:::{grid-item}
+![Vraag 8](assets/les1-tuv8.svg)
+:::
+:::{grid-item}
+![Antwoord 8A](assets/les1-tuv8a.svg)
+:::
+:::{grid-item}
+![Antwoord 8B](assets/les1-tuv8b.svg)
+:::
+:::{grid-item}
+![Antwoord 8C](assets/les1-tuv8c.svg)
+:::
+:::{grid-item}
+![Antwoord 8D](assets/les1-tuv8d.svg)
+:::
+:::{grid-item}
+![Antwoord 8E](assets/les1-tuv8e.svg)
+:::
+::::
 9. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die past bij de verschilvector $\vec{a}-\vec{b}$.
 10. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Laat $|\vec{a}|$ de lengte van vector $\vec{a}$ zijn. Welke optie hoort bij de lengte van de $x$-component van de vector $\vec{a}$ (dus $|\vec{a}_x|$)?
 11. Laat $\vec{a}=2\hat{x}+2\hat{y}$ een vector zijn. Welke optie past bij de lengte van deze vector?

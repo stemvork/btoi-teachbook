@@ -29,7 +29,7 @@ Je bent op zoek naar het volgende document:
 
 ## Logboek
 📋 Op basis van git commits.. 
-- 08 december 2026: Sinterklaasupdate Afbeeldingen TUV 1, Layout beter, TUV 2-3-4,
+- 08 december 2026: Sinterklaasupdate Afbeeldingen TUV 1, Layout beter, TUV 2-3-4-5-6-7-8,
 - 07 december 2026: Sinterklaasupdate Concept map/Les- en leerdoeloverzicht
 - 07 december 2026: Sinterklaasupdate TUV in les 1, Les 2 verbeteren, Les 3 uitwerken
 - 05 december 2026: Sinterklaasupdate voorbereiden, Hoofdpagina aanpassen, Voorkennis aanvullen
