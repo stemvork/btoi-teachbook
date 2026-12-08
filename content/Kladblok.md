@@ -48,12 +48,12 @@
 - [X] Afbeeldingen maken bij les 1 vraag 6 van vertaalde TUV.
 - [X] Afbeeldingen maken bij les 1 vraag 7 van vertaalde TUV.
 - [X] Afbeeldingen maken bij les 1 vraag 8 van vertaalde TUV.
-- [ ] Afbeeldingen maken bij les 1 vraag 9 van vertaalde TUV.
-- [ ] Afbeeldingen maken bij les 1 vraag 10 van vertaalde TUV.
-- [ ] Afbeeldingen maken bij les 1 vraag 11 van vertaalde TUV.
-- [ ] Afbeeldingen maken bij les 1 vraag 12 van vertaalde TUV.
-- [ ] Les 4 uitwerken.
-- [ ] Les 5 schetsen.
+- [X] Afbeeldingen maken bij les 1 vraag 9 van vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 10 van vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 11 van vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 12 van vertaalde TUV.
+- [ ] >>> Les 4 uitwerken.
+- [ ] >>> Les 5 schetsen.
 
 ## Bugs
 - ❌ Vanaf de hero page werkt het menu niet?

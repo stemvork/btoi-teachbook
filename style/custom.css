@@ -89,3 +89,21 @@ body {
     font-weight: bold;
   }
 }
+
+.vector-grid {
+  gap: 0.5rem;
+  margin-block: 0.75rem;
+}
+
+.vector-grid p,
+.vector-grid figure {
+  margin: 0;
+}
+
+.vector-grid img {
+  display: block;
+  width: 100%;
+  max-width: 10rem;
+  height: auto;
+  margin: 0 auto;
+}
