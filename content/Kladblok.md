@@ -41,6 +41,9 @@
 
 ## Taakjes 8 december
 - [X] Afbeeldingen maken bij les 1 **vraag 1** vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 2 van vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 3 van vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 4 van vertaalde TUV.
 - [ ] Afbeeldingen maken bij les 1 overige vragen van vertaalde TUV.
 - [ ] Les 4 uitwerken.
 - [ ] Les 5 schetsen.
