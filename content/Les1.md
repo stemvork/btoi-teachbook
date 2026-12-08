@@ -228,6 +228,27 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 :::
 ::::
 9. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die past bij de verschilvector $\vec{a}-\vec{b}$.
+::::{grid} 2 3 3 6
+:class: vector-grid
+:::{grid-item}
+![Vraag 9](assets/les1-tuv9.svg)
+:::
+:::{grid-item}
+![Antwoord 9A](assets/les1-tuv9a.svg)
+:::
+:::{grid-item}
+![Antwoord 9B](assets/les1-tuv9b.svg)
+:::
+:::{grid-item}
+![Antwoord 9C](assets/les1-tuv9c.svg)
+:::
+:::{grid-item}
+![Antwoord 9D](assets/les1-tuv9d.svg)
+:::
+:::{grid-item}
+![Antwoord 9E](assets/les1-tuv9e.svg)
+:::
+::::
 10. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Laat $|\vec{a}|$ de lengte van vector $\vec{a}$ zijn. Welke optie hoort bij de lengte van de $x$-component van de vector $\vec{a}$ (dus $|\vec{a}_x|$)?
 11. Laat $\vec{a}=2\hat{x}+2\hat{y}$ een vector zijn. Welke optie past bij de lengte van deze vector?
 12. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die past bij de verschilvector $\vec{a}-\vec{b}$.

@@ -20,7 +20,7 @@
     <path d="M8 15 l0 -14"/>
   </g>
 
-  <g transform="translate(8,8)" stroke="#222" stroke-width=".083" marker-end="url(#arrow)">
+  <g transform="translate(8,8)" stroke="#222" stroke-width=".123" marker-end="url(#arrow)">
     <path d="M0 0 l-2 -2"/>
     <circle cx="0" cy="0" r=".083" fill="#222"/>
   </g>

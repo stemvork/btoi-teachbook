@@ -44,7 +44,14 @@
 - [X] Afbeeldingen maken bij les 1 vraag 2 van vertaalde TUV.
 - [X] Afbeeldingen maken bij les 1 vraag 3 van vertaalde TUV.
 - [X] Afbeeldingen maken bij les 1 vraag 4 van vertaalde TUV.
-- [ ] Afbeeldingen maken bij les 1 overige vragen van vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 5 van vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 6 van vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 7 van vertaalde TUV.
+- [X] Afbeeldingen maken bij les 1 vraag 8 van vertaalde TUV.
+- [ ] Afbeeldingen maken bij les 1 vraag 9 van vertaalde TUV.
+- [ ] Afbeeldingen maken bij les 1 vraag 10 van vertaalde TUV.
+- [ ] Afbeeldingen maken bij les 1 vraag 11 van vertaalde TUV.
+- [ ] Afbeeldingen maken bij les 1 vraag 12 van vertaalde TUV.
 - [ ] Les 4 uitwerken.
 - [ ] Les 5 schetsen.
 
