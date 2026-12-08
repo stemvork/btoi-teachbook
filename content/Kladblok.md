@@ -32,12 +32,18 @@
 - [X] Les 1 TUV toevoegen, voor nu als vragen, later als één keer te maken nulmeting.
 - [X] Les 2 doornemen en verbeteringen wensen.
 - [X] Les 3 uitwerken.
-- [ ] Les 4 uitwerken.
-- [ ] Les 5 schetsen.
+- [ ] >>> Les 4 uitwerken.
+- [ ] >>> Les 5 schetsen.
 - [X] Input van Jeroen in Teachbook zetten.
 - [X] Concept map omzetten naar Mermaid om makkelijker te kunnen bewerken.
 - [X] Concept map "skill tree" versie proberen met aandacht voor vectorleerdoelen.
-- [ ] Afbeeldingen maken bij les 1 vertaalde TUV.
+- [ ] >>> Afbeeldingen maken bij les 1 vertaalde TUV.
+
+## Taakjes 8 december
+- [X] Afbeeldingen maken bij les 1 **vraag 1** vertaalde TUV.
+- [ ] Afbeeldingen maken bij les 1 overige vragen van vertaalde TUV.
+- [ ] Les 4 uitwerken.
+- [ ] Les 5 schetsen.
 
 ## Bugs
 - ❌ Vanaf de hero page werkt het menu niet?

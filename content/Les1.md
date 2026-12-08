@@ -95,6 +95,27 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 `Update: voor nu staan de vragen ook (kort) hier. Afbeeldingen volgen. Dit materiaal is een vertaling en hertekening van: ` [Supplemental materials](https://journals.aps.org/prstper/supplemental/10.1103/PhysRevSTPER.10.020115/Supplemental_Material.pdf)
 
 1. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die de som $\vec{a}+\vec{b}$ weergeeft.
+::::{grid} 1 2 3 6
+
+:::{grid-item}
+![Vraag 1](assets/les1-tuv1.svg)
+:::
+:::{grid-item}
+![Antwoord 1A](assets/les1-tuv1a.svg)
+:::
+:::{grid-item}
+![Antwoord 1B](assets/les1-tuv1b.svg)
+:::
+:::{grid-item}
+![Antwoord 1C](assets/les1-tuv1c.svg)
+:::
+:::{grid-item}
+![Antwoord 1D](assets/les1-tuv1d.svg)
+:::
+:::{grid-item}
+![Antwoord 1E](assets/les1-tuv1e.svg)
+:::
+::::
 2. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Welke optie is de beste interpretatie van het inproduct ($\vec{a}\cdot\vec{b}$)?
 3. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Kies de optie die past bij de $y$-component van $\vec{a}$ (dus $\vec{a}_y$).
 4. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$ die een onderlinge hoek $\theta$ hebben. De lengte van vector $\vec{a}$ is $|\vec{a}|$ en de lengte van vector $\vec{b}$ is $|\vec{b}|$. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
