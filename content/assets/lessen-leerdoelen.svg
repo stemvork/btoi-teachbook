@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1024" height="844" viewBox="-10 -10 512 422" role="img"
+     font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="central">
+  <style>
+    .must   { fill: #1f6fb2; }
+    .should { fill: #7fb3e0; }
+    .could  { fill: #e3eef8; stroke: #7fb3e0; }
+    .wit    { fill: #fff; }
+    .pil text { font-size: 9px; font-weight: bold; text-anchor: middle; }
+  </style>
+
+  <defs>
+    <g id="V1" class="pil">
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">V1</text>
+    </g>
+    <g id="V2" class="pil">
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">V2</text>
+    </g>
+    <g id="V3" class="pil">
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">V3</text>
+    </g>
+    <g id="V4" class="pil">
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">V4</text>
+    </g>
+    <g id="V5" class="pil">
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">V5</text>
+    </g>
+    <g id="V6" class="pil">
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">V6</text>
+    </g>
+    <g id="V7" class="pil">
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">V7</text>
+    </g>
+    <g id="V8" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">V8</text>
+    </g>
+    <g id="V9" class="pil">
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">V9</text>
+    </g>
+    <g id="V10" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">V10</text>
+    </g>
+    <g id="V11" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">V11</text>
+    </g>
+    <g id="V12" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">V12</text>
+    </g>
+    <g id="M1" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">M1</text>
+    </g>
+    <g id="M2" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">M2</text>
+    </g>
+    <g id="M3" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">M3</text>
+    </g>
+    <g id="M4" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">M4</text>
+    </g>
+    <g id="W1" class="pil">
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">W1</text>
+    </g>
+    <g id="W2" class="pil">
+      <rect class="should" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">W2</text>
+    </g>
+    <g id="W3" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">W3</text>
+    </g>
+    <g id="W4" class="pil">
+      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text x="13">W4</text>
+    </g>
+  </defs>
+
+  <rect x="-10" y="-10" width="100%" height="100%" fill="#fff"/>
+
+  <g fill="#bbb">
+    <rect x="15" y="0" width="3" height="62"/>
+    <rect x="15" y="68" width="3" height="62"/>
+    <rect x="15" y="136" width="3" height="62"/>
+    <rect x="15" y="204" width="3" height="96"/>
+    <rect x="15" y="306" width="3" height="96"/>
+  </g>
+  <g fill="#888" font-size="9">
+    <text transform="translate(7 31) rotate(-90)">Deel 1</text>
+    <text transform="translate(7 99) rotate(-90)">Deel 2</text>
+    <text transform="translate(7 167) rotate(-90)">Deel 3</text>
+    <text transform="translate(7 252) rotate(-90)">Deel 4</text>
+    <text transform="translate(7 354) rotate(-90)">Deel 5</text>
+  </g>
+
+  <g text-anchor="start" font-size="10">
+    <g transform="translate(26 0)">
+      <text y="7" font-weight="bold">1</text>
+      <text x="16" y="7">Kom ik nog thuis?</text>
+      <use href="#M3" x="16" y="22"/>
+      <use href="#W1" x="45" y="22"/>
+      <use href="#W3" x="74" y="22"/>
+      <use href="#W4" x="103" y="22"/>
+    </g>
+    <g transform="translate(26 34)">
+      <text y="7" font-weight="bold">2</text>
+      <text x="16" y="7">Waarom kom je nooit precies thuis?</text>
+      <use href="#V1" x="16" y="22"/>
+      <use href="#M1" x="45" y="22"/>
+      <use href="#W1" x="74" y="22"/>
+      <use href="#W4" x="103" y="22"/>
+    </g>
+    <g transform="translate(26 68)">
+      <text y="7" font-weight="bold">3</text>
+      <text x="16" y="7">Hoe schrijf ik een verplaatsing op?</text>
+      <use href="#V1" x="16" y="22"/>
+      <use href="#V2" x="45" y="22"/>
+      <use href="#V3" x="74" y="22"/>
+      <use href="#M2" x="103" y="22"/>
+    </g>
+    <g transform="translate(26 102)">
+      <text y="7" font-weight="bold">4</text>
+      <text x="16" y="7">Hoe houdt een drone bij waar hij is?</text>
+      <use href="#V4" x="16" y="22"/>
+      <use href="#V5" x="45" y="22"/>
+      <use href="#V6" x="74" y="22"/>
+      <use href="#V11" x="103" y="22"/>
+    </g>
+    <g transform="translate(26 136)">
+      <text y="7" font-weight="bold">5</text>
+      <text x="16" y="7">Wijst mijn thuisvector de goede kant op?</text>
+      <use href="#V9" x="16" y="22"/>
+    </g>
+    <g transform="translate(26 170)">
+      <text y="7" font-weight="bold">6</text>
+      <text x="16" y="7">Kom ik met deze stap dichter bij huis?</text>
+      <use href="#V9" x="16" y="22"/>
+      <use href="#V10" x="45" y="22"/>
+      <use href="#M3" x="74" y="22"/>
+    </g>
+    <g transform="translate(26 204)">
+      <text y="7" font-weight="bold">7</text>
+      <text x="16" y="7">Kan ik zelf een padintegrator bouwen?</text>
+      <use href="#V4" x="16" y="22"/>
+      <use href="#V11" x="45" y="22"/>
+      <use href="#M1" x="74" y="22"/>
+      <use href="#M2" x="103" y="22"/>
+      <use href="#W2" x="132" y="22"/>
+    </g>
+    <g transform="translate(26 238)">
+      <text y="7" font-weight="bold">8</text>
+      <text x="16" y="7">Wat doet een kleine koersfout met waar ik uitkom?</text>
+      <use href="#V7" x="16" y="22"/>
+      <use href="#V8" x="45" y="22"/>
+      <use href="#V9" x="74" y="22"/>
+      <use href="#M2" x="103" y="22"/>
+      <use href="#M4" x="132" y="22"/>
+    </g>
+    <g transform="translate(26 272)">
+      <text y="7" font-weight="bold">9</text>
+      <text x="16" y="7">Hoe nauwkeurig moet het zijn?</text>
+      <use href="#V12" x="16" y="22"/>
+      <use href="#M3" x="45" y="22"/>
+      <use href="#W2" x="74" y="22"/>
+    </g>
+    <g transform="translate(26 306)">
+      <text y="7" font-weight="bold">10</text>
+      <text x="16" y="7">Welk model heb ik gebouwd, en hoe goed is het?</text>
+      <use href="#V12" x="16" y="22"/>
+      <use href="#M1" x="45" y="22"/>
+      <use href="#M4" x="74" y="22"/>
+      <use href="#W1" x="103" y="22"/>
+      <use href="#W2" x="132" y="22"/>
+      <use href="#W3" x="161" y="22"/>
+    </g>
+    <g transform="translate(26 340)">
+      <text y="7" font-weight="bold">11</text>
+      <text x="16" y="7">Kan ik het in een nieuwe situatie?</text>
+      <use href="#V7" x="16" y="22"/>
+      <use href="#V8" x="45" y="22"/>
+      <use href="#W4" x="74" y="22"/>
+    </g>
+    <g transform="translate(26 374)">
+      <text y="7" font-weight="bold">12</text>
+      <text x="16" y="7">Wat is mijn antwoord op de onderzoeksvraag?</text>
+      <use href="#M4" x="16" y="22"/>
+    </g>
+  </g>
+
+  <g transform="translate(306 0)" text-anchor="start" font-size="9">
+    <text y="7" font-size="11" font-weight="bold">Leerdoelen</text>
+    <circle class="must"   cx="5" cy="23" r="5"/><text x="15" y="23">must-have</text>
+    <circle class="should" cx="5" cy="36" r="5"/><text x="15" y="36">should-have</text>
+    <circle class="could"  cx="5" cy="49" r="5"/><text x="15" y="49">could-have</text>
+
+    <text y="69" font-size="10" font-weight="bold">Vectoren</text>
+    <use href="#V1" y="83"/><text x="31" y="83">Vector als object</text>
+    <use href="#V2" y="97"/><text x="31" y="97">Pijl, kentallen, poolvorm</text>
+    <use href="#V3" y="111"/><text x="31" y="111">Lengte, richtingshoek</text>
+    <use href="#V4" y="125"/><text x="31" y="125">Optellen, aftrekken</text>
+    <use href="#V5" y="139"/><text x="31" y="139">Scalair, eenheidsvector</text>
+    <use href="#V6" y="153"/><text x="31" y="153">Verplaatsingen combineren</text>
+    <use href="#V7" y="167"/><text x="31" y="167">Vectorvoorstelling lijn</text>
+    <use href="#V8" y="181"/><text x="31" y="181">Snijpunt van twee lijnen</text>
+    <use href="#V9" y="195"/><text x="31" y="195">Inproduct en hoek</text>
+    <use href="#V10" y="209"/><text x="31" y="209">Loodrecht, normaalvector</text>
+    <use href="#V11" y="223"/><text x="31" y="223">Verplaatsing = snelheid × tijd</text>
+    <use href="#V12" y="237"/><text x="31" y="237">Modelleren met krachten</text>
+
+    <text y="259" font-size="10" font-weight="bold">Modelleren</text>
+    <use href="#M1" y="273"/><text x="31" y="273">Aannames</text>
+    <use href="#M2" y="287"/><text x="31" y="287">Wiskundig maken</text>
+    <use href="#M3" y="301"/><text x="31" y="301">Voorspellen, onderzoeken</text>
+    <use href="#M4" y="315"/><text x="31" y="315">Interpreteren, rapporteren</text>
+
+    <text y="337" font-size="10" font-weight="bold">Wetenschap</text>
+    <use href="#W1" y="351"/><text x="31" y="351">Bee-Nav uitleggen</text>
+    <use href="#W2" y="365"/><text x="31" y="365">Echt systeem, lesmodel, simulatie</text>
+    <use href="#W3" y="379"/><text x="31" y="379">Gegevens uit een bron halen</text>
+    <use href="#W4" y="393"/><text x="31" y="393">Biomimicrie</text>
+  </g>
+</svg>
