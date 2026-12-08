@@ -136,22 +136,21 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 ![Vraag 3](assets/les1-tuv3.svg)
 :::
 :::{grid-item}
-![Antwoord 1A](assets/les1-tuv3a.svg)
+![Antwoord 3A](assets/les1-tuv3a.svg)
 :::
 :::{grid-item}
-![Antwoord 1B](assets/les1-tuv3b.svg)
+![Antwoord 3B](assets/les1-tuv3b.svg)
 :::
 :::{grid-item}
-![Antwoord 1C](assets/les1-tuv3c.svg)
+![Antwoord 3C](assets/les1-tuv3c.svg)
 :::
 :::{grid-item}
-![Antwoord 1D](assets/les1-tuv3d.svg)
+![Antwoord 3D](assets/les1-tuv3d.svg)
 :::
 :::{grid-item}
-![Antwoord 1E](assets/les1-tuv3e.svg)
+![Antwoord 3E](assets/les1-tuv3e.svg)
 :::
 ::::
-
 4. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$ die een onderlinge hoek $\theta$ hebben. De lengte van vector $\vec{a}$ is $|\vec{a}|$ en de lengte van vector $\vec{b}$ is $|\vec{b}|$. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
 ::::{grid} 2 2 2 2
 :::{grid-item}
@@ -179,7 +178,33 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 :::
 ::::
 6. Laat $\vec{a}=\hat{x}+3\hat{y}$ en $\vec{b}=5\hat{x}$ vectoren zijn. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
+* A. $5$
+* B. $-15\hat{k}$
+* C. $5\hat{x}+3\hat{y}$
+* D. $6\hat{x}+3\hat{y}$
+* E. $5\hat{x}$
 7. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Kies de optie die past bij de $x$-component van $\vec{a}$ (dus $\vec{a}_x$).
+::::{grid} 2 3 3 6
+:class: vector-grid
+:::{grid-item}
+![Vraag 7](assets/les1-tuv7.svg)
+:::
+:::{grid-item}
+![Antwoord 7A](assets/les1-tuv7a.svg)
+:::
+:::{grid-item}
+![Antwoord 7B](assets/les1-tuv7b.svg)
+:::
+:::{grid-item}
+![Antwoord 7C](assets/les1-tuv7c.svg)
+:::
+:::{grid-item}
+![Antwoord 7D](assets/les1-tuv7d.svg)
+:::
+:::{grid-item}
+![Antwoord 7E](assets/les1-tuv7e.svg)
+:::
+::::
 8. In de figuur hieronder staat de vector $\vec{a}$. Kies de optie die past bij de vector $-3\vec{a}$.
 9. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die past bij de verschilvector $\vec{a}-\vec{b}$.
 10. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Laat $|\vec{a}|$ de lengte van vector $\vec{a}$ zijn. Welke optie hoort bij de lengte van de $x$-component van de vector $\vec{a}$ (dus $|\vec{a}_x|$)?
