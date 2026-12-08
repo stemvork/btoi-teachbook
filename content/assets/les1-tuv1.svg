@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="216" height="288" viewBox="0 0 9 12" role="img">
-  <title>Vectors a and b on a grid</title>
-
   <defs>
     <pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse">
       <path d="M1 0H0V1" fill="none" stroke="#bcc3c8" stroke-width=".042"/>
