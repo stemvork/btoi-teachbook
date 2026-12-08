@@ -18,7 +18,10 @@
         fill="url(#grid)" stroke="#bcc3c8" stroke-width=".021"/>
 
   <g stroke="#222" stroke-width=".083" marker-end="url(#arrow)">
-    <path d="M6 7 l-1 -5"/>
+    <path d="M6 8 l-1 -5"/>
   </g>
-  <circle cx="6" cy="7" r=".083" fill="#222"/>
+  <circle cx="6" cy="8" r=".083" fill="#222"/>
+  <g fill="#222" font-family="serif" font-size=".92">
+    <text x="4" y="2">(D)</text>
+  </g>
 </svg>

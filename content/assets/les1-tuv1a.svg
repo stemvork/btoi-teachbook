@@ -21,4 +21,7 @@
     <path d="M6 7 l-3 -1"/>
   </g>
   <circle cx="6" cy="7" r=".083" fill="#222"/>
+  <g fill="#222" font-family="serif" font-size=".92">
+    <text x="4" y="2">(A)</text>
+  </g>
 </svg>

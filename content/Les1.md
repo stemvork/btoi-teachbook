@@ -96,7 +96,7 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 
 1. In de figuur hieronder staan de vectoren $\vec{a}$ en $\vec{b}$. Kies de optie die de som $\vec{a}+\vec{b}$ weergeeft.
 ::::{grid} 1 2 3 6
-
+:class: vector-grid
 :::{grid-item}
 ![Vraag 1](assets/les1-tuv1.svg)
 :::
