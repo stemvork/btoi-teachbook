@@ -165,7 +165,19 @@ De drone vliegt verder in dezelfde richting tot hij 15 meter van huis is. In wel
 * E. $|\vec{a}|\cos(\theta)|\vec{b}|\sin(\theta)$
 :::
 ::::
-5. In de figuur hieronder staat de vector $\vec{a}$ en een lijst vectoren. Welke vector(en) hebben dezelfde richting als vector $\vec{a}$?
+5. In de figuur hieronder staat de vector $\vec{a}$ en een lijst vectoren $\vec{h}$ tot en met $\vec{l}$. Welke vector(en) hebben dezelfde richting als vector $\vec{a}$?
+::::{grid} 2 2 2 2
+:::{grid-item}
+![Vraag 5](assets/les1-tuv5.svg)
+:::
+:::{grid-item}
+* A. $\vec{k},\vec{l}$
+* B. $\vec{i},\vec{k}$
+* C. $\vec{k}$
+* D. $\vec{h},\vec{k},\vec{l}$
+* E. Geen enkele vector heeft dezelfde richting als vector $\vec{a}$
+:::
+::::
 6. Laat $\vec{a}=\hat{x}+3\hat{y}$ en $\vec{b}=5\hat{x}$ vectoren zijn. Welke optie is het inproduct ($\vec{a}\cdot\vec{b})$?
 7. In de figuur hieronder staat een vector $\vec{a}$ die een hoek $\varphi$ maakt met de verticale as. Kies de optie die past bij de $x$-component van $\vec{a}$ (dus $\vec{a}_x$).
 8. In de figuur hieronder staat de vector $\vec{a}$. Kies de optie die past bij de vector $-3\vec{a}$.
