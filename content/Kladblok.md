@@ -52,6 +52,9 @@
 - [X] Afbeeldingen maken bij les 1 vraag 10 van vertaalde TUV.
 - [X] Afbeeldingen maken bij les 1 vraag 11 van vertaalde TUV.
 - [X] Afbeeldingen maken bij les 1 vraag 12 van vertaalde TUV.
+- [X] Concept map als handgeschreven SVG en bouwscript.
+- [X] Lessen- en leerdoelen als handgeschreven SVG en bouwscript.
+- [X] Module in plaatjes toevoegen aan hoofdpagina.
 - [ ] >>> Les 4 uitwerken.
 - [ ] >>> Les 5 schetsen.
 
