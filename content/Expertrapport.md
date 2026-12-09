@@ -7,6 +7,22 @@
 ## Les 4: Vectoren zonder kentallen
 `Kepler, zeshoekprobleem, zwaartepuntsbepaling.`
 
+### Zeshoekprobleem
+Een ander voorbeeld waarin we kunnen werken met vectoren zonder kentallen is het zogeheten zeshoeksprobleem. Het zeshoekprobleem waar Jeroen aan refereerde staat bijv. op pagina 8 van https://www.wageningse-methode.nl/m/2015_45H%20wiskunde%20D/0.%20Meetkunde%202017/Hoofdstuk%203.%20Meetkunde%20met%20vectoren.pdf. Hieruit kunnen met leerlingen al stellingen worden geformuleerd en bewezen. Het werken met vectoren zonder kentallen vraagt onder andere het kunnen verschuiven van vectoren, wat aansluit bij het begrip vrije vector (vs. gebonden- of plaatsvector). Het zeshoeksprobleem komt nog meerdere keren terug in het hoofdstuk. `Sterke eigenschappen en opbouwende kritiek op Wageningse methode formuleren.`
+
+Ik vond ook dit (overlappend) materiaal, is dat soms van dezelfde auteurs? Onderdeel geweest van de ontwikkeling? Ging het vooraf of volgt het op Wageningse methode? https://www.fi.uu.nl/ctwo/lesmateriaaldir/ExperimenteelLesmateriaal/VWO%20Wiskunde%20B/Gereviseerd(najaar2011)/Hoofdstuk2/2_De_kracht_van_vectoren_dec2011.pdf
+
+Eigen toevoeging: simpel rekenwerk is ook mogelijk zonder kentallen. Misschien kan ik hier een opgave over maken? 
+
+`Zeshoeksituatie hieronder tekenen.`
+Neem een regelmatige zeshoek $ABCDEF$ met middelpunt $M$. Laat $\vec{a}=\overrightarrow{AB}$ de vector langs zijde $AB$ vanuit punt $A$ zijn en $\vec{b}=\overrightarrow{AF}$ de vector langs zijde $AF$ vanuit $A$. 
+
+Dan geldt vanwege de evenwijdigheid van de zijden dat $\overrightarrow{ED}=\overrightarrow{AB}=\vec{a}$ en dat $\overrightarrow{BC}=\overrightarrow{AF}=\vec{b}$. 
+
+We kunnen nu diagonalen uitdrukken als optelling van vectoren: $\overrightarrow{FC}=\overrightarrow{AB}+\overrightarrow{AB}=\vec{a}+\vec{a}=2\vec{a}$. Evenzo $\overrightarrow{BE}=\overrightarrow{AF}+\overrightarrow{AF}=\vec{b}+\vec{b}=2\vec{b}$. Dus een hoofddiagonaal is twee keer zo lang als een zijde. 
+
+> Schrijf de vector $\overrightarrow{AM}$ als optelling van $\vec{a}$ en $\vec{b}$.
+
 ## Les 5: Arbeid en projecties
 De formule voor de **arbeid** $W$ (bijv. in $\mathrm{J}=\mathrm{N}\cdot\mathrm{m}$) ten gevolge van een verplaatsing $\vec{s}$ onder invloed van een kracht $\vec{F}$ wordt gegeven door $W = \vec{F}\cdot \vec{s}$. 
 
