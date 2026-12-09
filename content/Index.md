@@ -1,7 +1,7 @@
 ---
 title: Bee-Nav - Kom ik nog thuis?
 site:
-  hide_outline: true
+  hide_outline: false
   hide_toc: true
   hide_title_block: false
   hide_authors: true
@@ -17,8 +17,14 @@ no-update-date: true
 <br />
 
 :::{note} Colofon
-Deze module is geschreven in het kader van Bètatechnische Onderwijsinnovatie aan de TU Delft. Naar aanleiding van een recente publicatie 📋 is lesmateriaal ontwikkeld voor het voortgezet onderwijs. Mijn dank gaat uit naar de volgende begeleiders en medestudenten: 📋. 
-::: 
+Deze module is geschreven in het kader van Bètatechnische Onderwijsinnovatie SL4400 aan de TU Delft. Naar aanleiding van een [recente publicatie](https://www.nature.com/articles/s41586-026-10461-3) is lesmateriaal ontwikkeld voor het voortgezet onderwijs over vectorwiskunde en modelleren. Mijn dank gaat uit naar de volgende begeleiders en medestudenten: 
+- Rutger Ockhorst, docent BTOI
+- Jeroen Spandaw, vakdidacticus wiskunde
+- Maarten Keus, medestudent BTOI, [module Katalysatoren](https://mdkeus.github.io/btoitest/)
+- Sjors van der Schot, medestudent BTOI, [module 2D Materialen](https://svanderschot.github.io/2d-materials/)
+- Yolande Muris, medestudent BTOI, module Optimalisatie
+::::
+
 ## Snel wegwijs worden?
 
 Je bent op zoek naar het volgende document:
