@@ -1,38 +1,41 @@
 # Docentenhandleiding
 
-## Nog een plek geven, vast geschreven
-### Les 3.1 Voorkennis: Pythagoras voorbeeld onderbouwing en andere ideeën
+# Aanvullingen n.a.v. lessen
+Nog een plek geven, alvast geschreven
+## Les 3.1 Voorkennis 
+### Pythagoras voorbeeld onderbouwing en andere ideeën
 Met de coördinaten $P(4,3)$ krijgen we de simpelste rechthoekige driehoek die leerlingen kennen, de $3\text{-}4\text{-}5$-driehoek. Als aanvulling kan aandacht worden gegeven aan de verschillende bewijzen van de Stelling van Pythagoras `link`, bijv. met Sangakus `link` of aan veelvouden van de $3\text{-}4\text{-}5$-driehoek of een programmeerproblem zoals Project Euler waar rechthoekige $a\text{-}b\text{-}c$-driehoeken moeten worden gevonden met $a+b+c\leq 100$ `link`. Of aan "Pythagoras" in hogere dimensies. 
 
-### Les 2: geblinddoekt lopen
+## Les 2: geblinddoekt lopen
 
-#### Materiaal en organisatie
+### Materiaal en organisatie
 - Per groepje van vier (2 tweetallen): blinddoek, meetlint, krijt of tape.
 - Optioneel: hoepel als thuisgebied.
 - Grote ruimte: gymzaal, aula of schoolplein met ongeveer 4x4 meter per groepje.
 - Instructie: ...
 - Verzamelen: assenstelsel op het bord, of GeoGebra met twee lijsten (route A en route B).
 
-#### Instructies per groepje
+### Instructies per groepje
 - Startpunt markeren met krijt of tape: $x$-as is de looprichting bij de start, de $y$-as wijst naar links.
 - Krijtcirkel (of hoepel) met straal van 1 meter (of kleiner bij hoepel) is het thuisgebied.
 - Eén leerling loopt geblinddoekt. De ander loopt mee en mag "stop" zeggen.
 - Leerlingen noteren: waar kwamen ze terecht met route A en met route B? 
 
-#### Bespreken van de uitkomsten
+### Bespreken van de uitkomsten
 - Spreiding: welke route geeft grotere spreiding?
 - Scheefheid: liggen alle punten aan dezelfde kant? Dit kan duiden op een systematische fout.
 - Wees bedacht op route vs. verplaatsing. 
 
-### Les 3: pijlendictee
+## Les 3: pijlendictee
 Bij het verzamelen van de zinnen komen er drie soorten naar boven:
 - kentallen (3 naar rechts en 2 omhoog)
 - lengte en richting (poolvorm, bijv. 3,6 lang en schuin omhoog)
 - twee punten (bijv. van $(1,1)$ naar $(4,3)$)
 
-### Les 3: misconcepten
+## Les 3: misconcepten
 Pas op: leerlingen verwarren vectoren met punten of met lengte. Leerlingen maken kwadrantfouten bij het werken met de tangens. Leerlingen verwisselen soms x en y in de kentallen.
 
+# Beoogde structuur
 ## 1. Doel en positionering
 
 Deze module is ontworpen voor het toekomstige vwo-vak **wiskunde techniek**. De kern bestaat uit minimaal tien uur onderwijs rond vectoren en wiskundig modelleren.

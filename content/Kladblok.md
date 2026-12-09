@@ -1,15 +1,45 @@
 # Kladblok
 
 # Sinterklaasupdate 
-- Planning
-- Concept map
-- Begeleidingsbehoefte
-- Bottlenecks
-- Leerlinghandleiding
-- Docentenhandleiding
-- Expertrapport
+## Stand van zaken (9 december)
+### Planning 
+(versie pitch 2 met terugkoppeling in kleur en opmerkingen)
+- 🟢 [44] Presenteren nieuwe pitch, examenopgave, conceptmap
+- 🟡 [44] Vragen stellen aan dequan ou (nog niet nodig gehad)
+- 🟢 [45] Leerdoelen verzamelen en voorkennis in kaart brengen, didactiek
+- 🟡 [46] Concept lessenserie ontwerpen: werkvormkeuze en samenhang
+    - Veel aandacht voor samenhang gehad, genoeg ideeën over werkvormkeuze, lesvolgorde aangepast en vastgesteld opschrijven kostte meer moeite dan gedacht
+- 🟡 [45+46] Feedback ophalen bij jeroen (en rutger) -> wel bij jeroen, nog niet bij rutger 
+- 🟡 [47] Expertrapport beginnen over paper, feedback verwerken lessenserie -> feedback verwerkt, expertrapport structuur staat maar nog weinig ingevuld
+- 🟡 [48] docenthandleiding beginnen met leerlingdenkbeelden, scharniervragen -> wel begonnen, ook aandacht gehad voor leerlingdenkbeelden vectoren met bijv. TUV en andere aantekeningen
+- 🔴 [47+48] Feedback ophalen bij Rutger en Jeroen -> Later bij Sinterklaasupdate wel in kaart gebracht wat de stand van zaken is in toelichtingen en gesprekken rond week 50.
+- 🔴 [49] Laatste kans aanvullingen te kiezen en dan hier te ontwerpen -> moet meer durven schrappen en wat ik mij voorneem in ieder geval afmaken, anders blijf ik zwemmen
+- 🟢 [50] Lesmateriaal, docenthandleiding en expertrapport verbeteren -> gaat volgens plan, had gedacht verder te zijn, maar kan zinvolle verbeteringen aan alle drie de documenten doen en doe dat ook.
+- [51] Lesmateriaal, docenthandleiding en expertrapport verbeteren -> gaat volgens plan, had gedacht verder te zijn, maar kan zinvolle verbeteringen aan alle drie de documenten doen en doe dat ook.
+    - Aanvulling op dit plan is dat de lessenserie (1 t/m 12) op zijn minst overal aan een minimumeis moet gaan voldoen. Zodat hier feedback op kan komen vanuit Rutger en Jeroen.
+- [1] Feedback verwerken, eindcheck tegen rubric, uitloop, layout verbeteren.
+- [2] Feedback verwerken, eindcheck tegen rubric, uitloop, layout verbeteren.
+- [3] Inleveren 19 januari of eerder
+### Concept map
+Niet aangepast, wel aangevuld met les- en leerdoelenoverzicht. Staan nu ook op de hoofdpagina. Uiteindelijk wil ik een klikbare versie van de conceptmap en les- en leerdoelen in één overzicht als voortgangsmonitor en navigatiemiddel. 
+### Begeleidingsbehoefte
+- Na twee bijeenkomsten met Jeroen ook urgent om een bijeenkomst plannen met Rutger.
+- Ik merk dat materiaal zien van medestudenten houvast geeft en motiverend werkt.
+- Combinatie van verantwoording afleggen over behaalde resultaten zonder (te grote) teleurstelling of angst. (Jeroen: "Sommige sessies/weken krijg je nu eenmaal minder af, dat kan zich weer uitmiddelen." werkte goed.)
+### Bottlenecks
+- Beschikbare tijd in de week (strategie: genoeg blokken plannen, probleem: komt iets tussen)
+- Energieniveau op die beschikbare tijd (strategie: taak kiezen die past bij energieniveau, alle beetjes helpen, even 10-15 minuten uitrazen/transitie en dan pas aan de slag)
+- Concreet maken van eerstvolgende acties (gaat al stuk beter, zie kladblok)
+- Niet in één keer goed willen doen, vertraagt meer dan het helpt (gaat mondjesmaat beter, blijft mentaal erg moeilijk het zo graag goed te willen doen, vooral wat betreft het lesmateriaal)
+- Niet altijd genoeg gehandeld naar de behoefte aan feedback/begeleiding of samenwerking/uitwisseling met andere studenten. (inzicht: zien wat anderen doen werkt zowel concretiserend als motiverend)
+### Leerlinghandleiding
+Les 1 t/m 3 beginnen vorm te krijgen, bepaalde handigheden kunnen dan overdragen/doordruppelen naar de andere 9 lessen. Bijv. maken van afbeeldingen of structureren van lesmateriaalteksten en -opdarchten.
+### Docentenhandleiding
+In ieder geval begonnen met wat ik daarin verwacht te beschrijven (structuur) en later notities gemaakt bij bepaalde lessen, dit matcht nog niet met elkaar en ik heb meer in mijn hoofd dan op papier en dat is onhandig als ik feedback wil.
+### Expertrapport
+Vakinhoudelijke aanvullingen met Jeroen besproken nog niet of deels verwerkt. Wetenschappelijke inhoud nog niet geschreven. Curriculumverantwoording staat al op andere plekken (o.a. kladblok, examenopgave en les- en leerdoelen), maar nog niet in expertrapport. TUV Barniol Zavala nu alleen links, aantekening schrijven over deze bron en waarom/hoe ik deze gebruik.
 
-## Overwegingen
+## Overwegingen (5 december)
 - Zowel Bee-Nav als vectorwiskunde moeten voldoende aandacht krijgen.
 - Voor nu is af en mogelijk goed genoeg even het belangrijkste, ik begin achter te lopen.
 - Gestructureerd werken helpt om dingen niet opnieuw te hoeven doen of te "zwemmen".
@@ -57,6 +87,11 @@
 - [X] Module in plaatjes toevoegen aan hoofdpagina.
 - [ ] >>> Les 4 uitwerken.
 - [ ] >>> Les 5 schetsen.
+
+## Taakjes 9 december
+- [ ] Les 4 uitwerken.
+- [ ] Les 5 schetsen.
+- [ ] Expertrapport aanvullen n.a.v. gesprek met Jeroen
 
 ## Bugs
 - ❌ Vanaf de hero page werkt het menu niet?

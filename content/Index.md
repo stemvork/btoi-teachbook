@@ -17,19 +17,21 @@ no-update-date: true
 <br />
 
 :::{note} Colofon
-Deze module is geschreven in het kader van Bètatechnische Onderwijsinnovatie SL4400 aan de TU Delft. Naar aanleiding van een [recente publicatie](https://www.nature.com/articles/s41586-026-10461-3) is lesmateriaal ontwikkeld voor het voortgezet onderwijs over vectorwiskunde en modelleren. Mijn dank gaat uit naar de volgende begeleiders en medestudenten: 
+Deze module is geschreven door Jasper Eenhoorn in het kader van Bètatechnische Onderwijsinnovatie (BTOI) SL4400 aan de TU Delft. Naar aanleiding van een [recente publicatie](https://www.nature.com/articles/s41586-026-10461-3) is lesmateriaal ontwikkeld voor het voortgezet onderwijs over vectorwiskunde en modelleren. Mijn dank gaat uit naar de volgende begeleiders en medestudenten: 
 - Rutger Ockhorst, docent BTOI
 - Jeroen Spandaw, vakdidacticus wiskunde
 - Maarten Keus, medestudent BTOI, [module Katalysatoren](https://mdkeus.github.io/btoitest/)
 - Sjors van der Schot, medestudent BTOI, [module 2D Materialen](https://svanderschot.github.io/2d-materials/)
 - Yolande Muris, medestudent BTOI, module Optimalisatie
+
+Tevens dank ik Freek Pols voor een eerdere workshop [Teachbook](www.teachbooks.io) en de starterkit [JBOSS](https://tud-jb-os.github.io/starterkit/).
 ::::
 
 ## Snel wegwijs worden?
 
 Je bent op zoek naar het volgende document:
-- [Leerlinghandleiding](Leerlinghandleiding.md): het lesmateriaal voor wiskundeonderwijs over vectoren aan de hand van Bee-Nav.
-- [Docentenhandleiding](Docentenhandleiding.md): aanvullende materialen voor docenten die deze module willen gebruiken.
+- [Leerlinghandleiding](Leerlinghandleiding.md): het lesmateriaal over vectoren aan de hand van Bee-Nav.
+- [Docentenhandleiding](Docentenhandleiding.md): aanvullende materialen voor gebruik door docenten.
 - [Expertrapport](Expertrapport.md): verantwoording van de gemaakte keuzes en verdieping in de materie.
 - [Kladblok](Kladblok.md): meelezen met het proces. 
 
@@ -46,8 +48,11 @@ Je bent op zoek naar het volgende document:
 ::::
 
 ## Logboek
+- 09 december 2026: Sinterklaasupdate Expertrapport n.a.v. gesprek met Jeroen
+- 09 december 2026: Sinterklaasupdate Stand van zaken in [Kladblok](/kladblok)
+    - d.w.z. planning, concept map, begeleidingsbehoefte, bottlenecks en LH/DH/ER[^1]
 - 08 december 2026: Sinterklaasupdate Conceptmap, Lessen en Leerdoelen
-- 08 december 2026: Sinterklaasupdate TUV 2-3-4-5-6-7-8-9-10-11-12
+- 08 december 2026: Sinterklaasupdate TUV[^2] 2-3-4-5-6-7-8-9-10-11-12
 - 08 december 2026: Sinterklaasupdate Afbeeldingen TUV 1, Layout beter
 - 07 december 2026: Sinterklaasupdate Concept map/Les- en leerdoeloverzicht
 - 07 december 2026: Sinterklaasupdate TUV in les 1, Les 2 verbeteren, Les 3 uitwerken
@@ -58,3 +63,6 @@ Je bent op zoek naar het volgende document:
 - 02 oktober 2026: Teachbook aanpassen, Concept map, Inleiding, Examenopgave, Abstract.
 
 📋 Op basis van git commits.. 
+
+[^1]: Leerlinghandleiding, Docenthandleiding en Expertrapport
+[^2]: Test of Understanding of Vectors (Barniol en Zavala)

@@ -1,5 +1,40 @@
 # Expertrapport
 
+# Aanvullingen n.a.v. meeting met Jeroen
+## Les 2: Wortel-n bij meetfouten
+`Verklaren waarom de totale meetfout na n stappen schaalt met wortel n.`
+
+## Les 4: Vectoren zonder kentallen
+`Kepler, zeshoekprobleem, zwaartepuntsbepaling.`
+
+## Les 5: Arbeid en projecties
+De formule voor de **arbeid** $W$ (bijv. in $\mathrm{J}=\mathrm{N}\cdot\mathrm{m}$) ten gevolge van een verplaatsing $\vec{s}$ onder invloed van een kracht $\vec{F}$ wordt gegeven door $W = \vec{F}\cdot \vec{s}$. 
+
+Het inproduct is verwant aan **projecties** van vectoren op andere vectoren. 
+Laat $\vec{a}$ en $\vec{b}$ vectoren zijn. 
+Dan is de **vectorprojectie** van vector $\vec{a}$ op vector $\vec{b}$ de vector $\mathrm{proj}_{\vec{b}}(\vec{a})$ langs vector $\vec{b}$. 
+De lengte van de geprojecteerde vector $\mathrm{proj}_{\vec{b}}(\vec{a})$ is even lang als de component van vector $\vec{a}$ langs vector $\vec{b}$. 
+De geprojecteerde vector is te berekenen met $\mathrm{proj}_{\vec{b}}(\vec{a})=\left(\dfrac{\vec{a}\cdot\vec{b}}{|\vec{b}||\vec{b}|}\right)\vec{b}=(\vec{a}\cdot\hat{b})\hat{b}$
+
+Op vergelijkbare wijze kunnen we spreken van de **scalaire projectie**, waarbij we niet de vector langs $\vec{b}$ opstellen die de component van vector $\vec{a}$ langs vector $\vec{b}$ beschrijft, maar alleen de grootte van deze componentvector. We schrijven $\mathrm{comp}_{\vec{b}}(\vec{a})=\dfrac{\vec{a}\cdot\vec{b}}{|\vec{b}|}=\vec{a}\cdot\hat{b}$.
+
+Uit deze definitie kunnen we de arbeid (scalar) interpreteren als de (scalaire) projectie van de kracht langs de afgelegde weg $W=\mathrm{comp}_{\vec{s}}(\vec{F})=\vec{F}\cdot\hat{s}$. 
+
+Soms komen we het begrip _effectieve kracht_ tegen: $F_{\|}=\dfrac{\vec{F}\cdot\vec{s}}{|\vec{s}|}=|\vec{F}|\cos(\theta)$ met $\theta$ de hoek tussen kracht $\vec{F}$ en verplaatsing $\vec{s}$. Daarmee kunnen we de gegeven inproductformule door herleiding verkrijgen: $W=F_{\|}\cdot|\vec{s}|=\left(\dfrac{\vec{F}\cdot\vec{s}}{|\vec{s}|}\right)\cdot|\vec{s}|=\vec{F}\cdot\vec{s}$.
+
+
+## Les 12: Discussie van kwaliteit en aanbevelingen voor vervolgonderzoek
+Ik denk hierbij aan de werkvormen die Erasmus Universiteit aanbiedt bij het profielwerkstuk (PWS).
+
+## Leerdoel 3: Definitie van $\varphi$
+De richtingshoek $\varphi$ van een twee-dimensionale niet-nul vector $\vec{v}$ (i.e. $\vec{v}\in\mathbb{R}^2$ met $\vec{v}\neq \vec{0}$) is gedefinieerd als de hoek die de vector $\vec{v}$ maakt met de positieve $x$-as, tegenwijzerzin (tegen de wijzers van de klok in) gemeten, met $\varphi\in[0,2\pi)$ of $\varphi\in(-\pi,\pi]$. Tenzij anders vermeld zijn onze vectoren tweedimensionaal en niet-nul. Wat betreft het domein kiezen we $[0,2\pi)$ tenzij anders vermeld.
+
+## Leerdoel 11/12: Object in evenwicht: krachten en momenten
+`Als krachten in evenwicht zijn, dan hangt momentsvoorwaarde niet van gekozen draaipunt af (het belang van vrije vectoren).`
+
+`Bewegend object (puntmassa) en die heeft snelheid op een zeker tijdstip op een bepalade plek en er werkt een kracht (ontbinden in parallel en loodrecht).`
+
+# Aanvullingen bij lessen
 ## TUV 
 Barniol en Zavala
 - Supplemental materials 12 items without context https://journals.aps.org/prstper/supplemental/10.1103/PhysRevSTPER.10.020115/Supplemental_Material.pdf
@@ -8,6 +43,8 @@ Barniol en Zavala
 - IEEE https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10343624
 - Tutorial worksheet https://www.ejmste.com/download/a-tutorial-worksheet-to-help-students-develop-the-ability-to-interpret-the-dot-product-as-a-4607.pdf
 
+
+# Bedachte structuur
 ## 1. Inleiding
 
 Deze BTOI-module vertaalt recent wetenschappelijk onderzoek naar robotnavigatie naar onderwijs voor het toekomstige vwo-vak wiskunde techniek.
