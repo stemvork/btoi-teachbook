@@ -1,7 +1,16 @@
 # Wijst mijn thuisvector de goede kant op? 
-## Hoekfout, cosinusregel, inproduct.
 
-:::{note .dropdown} Structuur
+Hoekfout, cosinusregel, inproduct.
+
+## Aanleiding
+## Voorspellen
+## Theorie
+## Voorbeeld
+## Zelf aan de slag
+## Terugblik
+
+
+:::{note} Structuur
 1. Aanleiding: waarom willen we dit weten?
     - 50-100 woorden
 2. Voorspellen: wat denk je dat er gebeurt?

@@ -59,20 +59,20 @@
       <text x="13">V12</text>
     </g>
     <g id="M1" class="pil">
-      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
-      <text x="13">M1</text>
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">M1</text>
     </g>
     <g id="M2" class="pil">
-      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
+      <rect class="should" y="-6.5" width="26" height="13" rx="6.5"/>
       <text x="13">M2</text>
     </g>
     <g id="M3" class="pil">
-      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
-      <text x="13">M3</text>
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">M3</text>
     </g>
     <g id="M4" class="pil">
-      <rect class="could" y="-6.5" width="26" height="13" rx="6.5"/>
-      <text x="13">M4</text>
+      <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>
+      <text class="wit" x="13">M4</text>
     </g>
     <g id="W1" class="pil">
       <rect class="must" y="-6.5" width="26" height="13" rx="6.5"/>

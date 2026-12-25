@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="calc(18*24)" height="calc(16*24)" viewBox="0 0 9 8" role="img">
+  <defs>
+    <pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse">
+      <path d="M1 0H0V1" fill="none" stroke="#bcc3c8" stroke-width=".042"/>
+    </pattern>
+
+    <marker id="arrow" viewBox="0 0 1 1"
+            markerWidth="4" markerHeight="4" refX="1" refY=".5" orient="auto">
+      <path d="M0 0L1 .5L0 1Z" fill="#222"/>
+    </marker>
+  </defs>
+
+  <rect width="9" height="8" fill="white"/>
+  <rect x="1" y="1" width="7" height="6"
+        fill="url(#grid)" stroke="#bcc3c8" stroke-width=".021"/>
+
+  <g transform="translate(2 6)" fill="none">
+    <g stroke="#222" stroke-width=".043" marker-end="url(#arrow)">
+      <path d="M-0.5 0 l6 0"/>
+      <path d="M0  0.5 l0 -5"/>
+    </g>
+    <g stroke="#222" stroke-width=".065">
+      <path d="M0  0   l4 -3"/>
+    </g>
+    <circle r=".083" fill="#222"/>
+
+    <g transform="translate(4 -3) scale(0.05)" stroke="#222" stroke-width="1">
+      <defs><circle id="rotor" r="2" fill="white" /></defs>
+      <path d="M-5 -5 l10 10 M-5 5 l10 -10"/>
+      <use href="#rotor" x="-5" y="-5" />
+      <use href="#rotor" x=" 5" y="-5" />
+      <use href="#rotor" x="-5" y=" 5" />
+      <use href="#rotor" x=" 5" y=" 5" />
+      <ellipse rx="4" ry="3" fill="#ffc247"/>
+      <path d="M-1 -3 v6 M1 -3 v6"/>
+    </g>
+
+    <g fill="#222" font-family="serif" font-size=".57" font-style="italic">
+      <text x="-.15" y=".57" text-anchor="end" font-style="italic">O</text>
+      <text x="5.25" y="0.5" font-style="italic">x</text>
+      <text x=".16" y="-4.53" font-style="italic">y</text>
+    </g>
+  </g>
+</svg>

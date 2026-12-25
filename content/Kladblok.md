@@ -89,9 +89,9 @@ Vakinhoudelijke aanvullingen met Jeroen besproken nog niet of deels verwerkt. We
 - [ ] >>> Les 5 schetsen.
 
 ## Taakjes 9 december
-- [ ] Les 4 uitwerken.
-- [ ] Les 5 schetsen.
-- [ ] Expertrapport aanvullen n.a.v. gesprek met Jeroen
+- [ ] >>> Les 4 uitwerken.
+- [ ] >>> Les 5 schetsen.
+- [X] Expertrapport aanvullen n.a.v. gesprek met Jeroen
 
 ## Bugs
 - ❌ Vanaf de hero page werkt het menu niet?

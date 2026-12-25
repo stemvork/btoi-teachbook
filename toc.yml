@@ -6,7 +6,9 @@ project:
     #   children:
     #     - file: content/firststeps.md
     - file: content/Introduction.md
-    - file: content/Examenopgave.md
+    - file: content/Producten.md
+      children:
+        - file: content/Examenopgave.md
     - file: content/Leerlinghandleiding.md
       children:
         - file: content/Les1.md
@@ -14,6 +16,13 @@ project:
         - file: content/Les3.md
         - file: content/Les4.md
         - file: content/Les5.md
+        - file: content/Les6.md
+        - file: content/Les7.md
+        - file: content/Les8.md
+        - file: content/Les9.md
+        - file: content/Les10.md
+        - file: content/Les11.md
+        - file: content/Les12.md
     - file: content/Docentenhandleiding.md
     - file: content/Expertrapport.md
     # - file: content/Skilltree.md

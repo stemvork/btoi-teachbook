@@ -29,8 +29,14 @@ async function render({ el }) {
     anchor.href = img.src;
     anchor.className = LINK_CLASS;
     anchor.style.cursor = 'zoom-in';
-    if (img.alt) anchor.dataset.title = img.alt;
-    if (caption) anchor.dataset.description = caption;
+    // FIX: Double caption problem
+    if (caption) {
+      anchor.dataset.description = caption;
+    } else if (img.alt) {
+      anchor.dataset.title = img.alt;
+    }
+    // if (img.alt) anchor.dataset.title = img.alt;
+    //if (caption) anchor.dataset.description = caption;
     img.parentNode.insertBefore(anchor, img);
     anchor.appendChild(img);
   });

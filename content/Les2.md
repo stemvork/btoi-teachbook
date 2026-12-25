@@ -1,13 +1,18 @@
 # Waarom kom je met alleen padintegratie nooit precies thuis? 
+
 Geblinddoekt lopen en in één rechte lijn terug.
 
 ## Aanleiding
 
 In de vorige les zag je hoe Bee-Nav werkt. Ver van huis houdt een drone bij hoe ver en in welke richting hij vliegt, dat heet **padintegratie**. Pas dichtbij huis, in het thuisgebied, herkent hij de omgeving. Vandaag ben jij de drone. Met een blinddoek op loop je een route, daarna loop je in een rechte lijn terug naar het startpunt. Hoe goed ben je zelf in het navigeren zonder dat je kunt zien waar je bent?
 
-:::{admonition} Voorspellen
+## Voorspellen
+:::{admonition} Lopen met een blinddoek op
 :class: important
 Je loopt twee routes, A en B. Ze eindigen op hetzelfde punt, maar route B heeft meer bochten.
+
+- Route A (1 bocht): 4 vooruit, linksaf, 3 vooruit.
+- Route B (5 bochten): 1 vooruit, linksaf, 1 vooruit, rechtsaf, 1 vooruit, linksaf, 1 vooruit, rechtsaf, 1 vooruit, 2 vooruit, linksaf, 1 vooruit.
 1. Kom je bij route A binnen de cirkel uit? En bij route B?
 2. Bij welke route is je misser groter? Waarom denk je dat?
 :::
@@ -22,7 +27,7 @@ Je loopt twee routes, A en B. Ze eindigen op hetzelfde punt, maar route B heeft 
 
 ## Theorie
 
-Een route is een lijst van stukjes die je aflegt, elk een lengte en een richting, een lijst vectoren dus. De verplaatsing is de optelling van deze stukjes, een vector van het startpunt naar het eindpunt. Meerdere routes zouden dezelfde verplaatsing kunnen beschrijven. `Voorbeelden geven.`
+Een route is een lijst van stukjes die je aflegt, elk met een afstand en een richting. De verplaatsing de rechte pijl van het startpunt naar het eindpunt. is de optelling van deze stukjes, een vector van het startpunt naar het eindpunt. Meerdere routes zouden dezelfde verplaatsing kunnen beschrijven. `Voorbeelden geven.`
 
 Tijdens deze activiteit deden we bepaalde aannames. Het is belangrijk dat je de aannames onder woorden kunt brengen. Als die aannames niet kloppen, ontstaat er een verschil tussen waar je denkt dat je uitkomt en waar je echt uitkomt. Er ontstaan fouten, zowel in afstand als in richting. Hierbij een aantal voorbeelden van aannames:
 - al je stappen zijn even lang;

@@ -107,3 +107,17 @@ body {
   height: auto;
   margin: 0 auto;
 }
+
+.draaiboek h4 {
+  text-decoration: underline;
+  padding-left: 0.5rem;
+}
+
+.draaiboek table {
+  margin-top: 0;
+  margin-left: 0;
+}
+
+.myst-card-body > :is(h1, h2, h3, h4, h5) {
+  margin-top: 1rem;
+}

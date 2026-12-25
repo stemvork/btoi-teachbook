@@ -9,8 +9,6 @@ site:
 numbering:
   title:
     enabled: false
-
-no-update-date: true
 ---
 
 # Bee-Nav - Kom ik nog thuis?

@@ -15,10 +15,10 @@ const leerdoelen = {
     ['V12', 'could', 'Modelleren met krachten'],
   ],
   Modelleren: [
-    ['M1', 'could', 'Aannames'],
-    ['M2', 'could', 'Wiskundig maken'],
-    ['M3', 'could', 'Voorspellen, onderzoeken'],
-    ['M4', 'could', 'Interpreteren, rapporteren'],
+    ['M1', 'must', 'Aannames'],
+    ['M2', 'should', 'Wiskundig maken'],
+    ['M3', 'must', 'Voorspellen, onderzoeken'],
+    ['M4', 'must', 'Interpreteren, rapporteren'],
   ],
   Wetenschap: [
     ['W1', 'must',   'Bee-Nav uitleggen'],

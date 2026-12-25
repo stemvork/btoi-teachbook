@@ -99,7 +99,35 @@ Bij nieuwe situaties formuleren leerlingen waar mogelijk eerst een verwachting. 
 ### 5.5 Gespreide formatieve diagnostiek
 Eerder behandelde kernbegrippen keren regelmatig terug in korte checks. De docent gebruikt leerlingantwoorden om een gerichte vervolgactie te kiezen. Dat kan zijn: doorgaan, representaties verbinden, misconcepten bespreken of aanvullende oefening bieden. 
 
+:::{div}
+:class: draaiboek
 ## 6. Globaal draaiboek
+
+Het materiaal is ontworpen voor 12 lessen van 50 minuten, zonder huiswerk. Voor andere lestabellen staan suggesties opgenomen in deze docenthandleiding bij de betreffende les. Met name voor iets langere lessen zijn suggesties opgenomen. Deze suggesties kunnen ook in de lessen worden ingebed, waarbij sommige onderdelen verschuiven naar het huiswerk dat aan leerlingen kan worden opgegeven. Zo kan de docent de module naar zijn/haar eigen hand zetten.
+
+### Les 1
+
+ Onderdeel | Tijd | Opmerking | 
+-----------|------|-----------|
+ Achtergrond | 2 min
+ Kijkopdracht | 6 min
+ Onderzoeksvraag | 
+ Wiskundige voorkennis | 10 min | Kan uitgebreider, zie docenthandleiding (DH) | 
+ TUV | 20 min | Kan als huiswerk (HW) |
+ **Totaal** | **40 min** |
+
+### Les 2
+ Onderdeel | Tijd | Opmerking | 
+-----------|------|-----------|
+ Aanleiding | a min
+ Voorspellen | b min
+ Theorie | c min
+ Voorbeelden | d min
+ Zelf proberen | e min
+ Terugblik | f min
+ _Totaal_ | 40 min |
+:::
+
 ## 7. Formatieve evaluatie
 
 Verspreid over de lessen worden formatieve elementen ingezet, waaronder:

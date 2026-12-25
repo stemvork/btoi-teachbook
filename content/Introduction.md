@@ -17,7 +17,6 @@ Op basis van het paper [Efficient robot navigation inspired by honeybee learning
 
 ```{figure} assets/conceptmap.svg
 :name: concept-map
-:label: concept-map
 :alt: Concept map of the Bee-Nav paper
 :align: center
 
@@ -26,7 +25,6 @@ Kernconcepten uit het Bee-Nav paper en de verbanden ertussen.
 
 ```{figure} assets/lessen-leerdoelen.svg
 :name: lessen-leerdoelen
-:label: lessen-leerdoelen
 :alt: Lessen en leerdoelen in deze module
 :align: center
 
