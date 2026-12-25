@@ -27,9 +27,9 @@ Korte presentatie door de MAVLab onderzoeksgroep.
 In het lesmateriaal staat onderstaande formulering van de onderzoeksvraag centraal. Dat is een andere onderzoeksvraag dan de wetenschappers hanteerden. Een vraag stuurt waar je naar op zoek gaat en beschrijft van welke kennis je uitgaat.
 ```{embed} #centrale-vraag
 ```
-
-:::{tip} Onderzoeksvraagopdracht
+::::{div}
 :label: ex-onderzoeksvraag
+:::{tip} Onderzoeksvraagopdracht
 Waar sturen de onderstaande versies van de vraag op af? Welke begrippen ken je nog niet of zou je moeten definiëren? 
 % Vergelijk met devolgende onderzoeksvragen. Wat komt er bij kijken om die vraag te beantwoorden? Welke aspecten krijgen meer of juist minder aandacht? Welke vraag klopt het beste bij het wetenschappelijke paper en welke past het beste bij deze module? `Vragen is prima, maar leerlingen moeten hun antwoord ook ergens mee kunnen vergelijken. Een module moet iets vertellen en uiteenzetten, niet alleen vragen. Verschil tussen klasgesprek voeren en materiaal schrijven. Bijvoorbeeld per vraag wat aspecten noemen die nodig zijn om de vraag te beantwoorden, overeenkomsten en verschillen en aangeven welke volgens mij het beste bij onderzoek en module passen.`
 1. Kan een heel kleine drone, met weinig rekenkracht aan boord, zelf de weg terug naar huis vinden?
@@ -37,6 +37,7 @@ Waar sturen de onderstaande versies van de vraag op af? Welke begrippen ken je n
 3. Hoe precies moet een drone zijn route bijhouden om zijn thuisgebied terug te vinden?
 4. Hoe groot mag de koersfout van drone zijn om nog in zijn thuisgebied uit te komen?
 :::
+::::
 
 :::{important} Mogelijk antwoord bij @ex-onderzoeksvraag
 :class: dropdown
@@ -64,7 +65,8 @@ Een bijendrone vliegt van 4 meter oostwaarts en 3 meter noordwaarts.
 
 Over elk van deze zaken zullen we één en ander herhalen, waarbij we ook meteen wat afspraken kunnen maken die in deze module zullen gelden.
 
-(vk-assenstelsel-en-coordinaten)=
+::::::{div}
+:label: vk-assenstelsel-en-coordinaten
 :::::{card}
 ### Assenstelsels en coördinaten
 We spreken af dat een assenstelsel twee assen heeft, de $x$-as en de $y$-as. Waar deze assen elkaar snijden is de oorsprong, het punt $O(0,0)$. Als we een punt $P(4,3)$ schrijven, dan lezen we dit als $P(x_P,y_P)$ dus $x_P=4$ en $y_P=3$. De positieve $x$-as wijst naar het oosten en de positieve $y$-as wijst naar het noorden. Tenzij anders vermeld zijn de afstanden in meters.
@@ -76,8 +78,10 @@ Een drone vliegt vanuit thuis 3 meter naar het oosten en dan 2 meter naar het zu
 De drone bevindt zich dan in $P(2,-2)$.
 :::
 :::::
+::::::
 
-(vk-stelling-van-pythagoras)=
+:::::{div}
+:label: vk-stelling-van-pythagoras
 ::::{card}
 ### Stelling van Pythagoras
 De afstand van $O$ tot $P$ is de schuine zijde van een rechthoekige driehoek. Met de stelling van Pythagoras: $$ OP=\sqrt{x^2+y^2} $$
@@ -95,8 +99,10 @@ De afstand tot $O(0,0)$ is $\sqrt{2^2+(-2)^2}=\sqrt{8}=2\sqrt{2}=2{,}8$.
 Hij heeft $3 + 2 + 1=6$ meter gevlogen.
 :::
 ::::
+:::::
 
-(vk-richtingshoeken)=
+:::::{div}
+:label: vk-richtingshoeken
 ::::{card}
 ### Richtingshoeken (SOSCASTOA)
 De richtingshoek $\alpha$ is de hoek tussen de positieve $x$-as en de lijn $OP$, tegen de klok in gemeten. In de rechthoekige driehoek geldt "SOS CAS TOA":
@@ -121,8 +127,10 @@ De richtingshoek is in het tweede kwadrant, tussen 90 en 180 graden, dus
 180-36{,}8\ldots\approx 143,1^\circ
 :::
 ::::
+:::::
 
-(vk-gelijkvormigheid)=
+:::::{div}
+:label: vk-gelijkvormigheid
 ::::{card}
 ### Gelijkvormigheid (vergrotingsfactor)
 Vliegt de drone in een rechte lijn van $O$ naar $P$, dan is op elk moment een gelijkvormige rechthoekige driehoek te maken van de horizontale en de verticale verplaasting, en $OP$ als schuine zijde.  Gelijkvormig betektent hier dat de driehoeken dezelfde vorm hebben, ook al zijn ze niet even groot. De richtingshoek is even groot en omdat er ook een rechte hoek is. Alle zijden worden met dezelfde factor vermenigvuldigd. `Verwoording kan helderder/preciezer: zelfde richtingshoek.`
@@ -145,6 +153,7 @@ De gevraagde positie is drie keer verder. Dus de drone is in $(12,9)$.
 % 
 % `Hier enkele voorbeelden en definities geven om de voorkennis inhoudelijk door te nemen.`
 ::::
+:::::
 
 
 ## TUV diagnostische vragen
